@@ -72,5 +72,10 @@ There are two copies of the ini because the game loads the DLL from the folder o
 - [Bump maps](docs/BUMPS.md): how they are made, and how to add or change one
 - [Testing](docs/TESTING.md)
 
+## Licence
+
+Our own code is under the [MIT licence](LICENSE). Code from other projects keeps its own licence:
+see [package/THIRD-PARTY-NOTICES.txt](package/THIRD-PARTY-NOTICES.txt).
+
 FINAL FANTASY XI belongs to Square Enix. This is an unofficial project with no connection to them. Add-ons like this
 are not covered by the game's terms of use, so using it is your own decision.

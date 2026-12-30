@@ -48,6 +48,7 @@ def main():
         'uninstall.bat': text(os.path.join(PKG, 'uninstall.bat')),
         'README.txt': text(os.path.join(PKG, 'README.txt')),
         'THIRD-PARTY-NOTICES.txt': text(os.path.join(PKG, 'THIRD-PARTY-NOTICES.txt')),
+        'LICENSE.txt': text(os.path.join(ROOT, 'LICENSE')),
         'setup/ffxigfx.cmd': text(os.path.join(PKG, 'setup', 'ffxigfx.cmd')),
         'files/d3d8.dll': dll,
         'files/FFXIGraphics.exe': exe,
