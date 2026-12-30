@@ -1,0 +1,96 @@
+# Upper, Lower and Port Jeuno. Checked by eye, 2026-12-27. Same form as rulude.txt; names from world_batch.py's sheets.
+514_r_2ju02b: none
+1022_r_2ju04c: rough; none 4 0 15 14
+1255_brick_m: block
+1256_ground_1: block
+1257_stone_wh: rough
+1258_sunakabe: rough
+1259_brick_f: rough
+1921_e_kanban: wood; carved 0 0 4 8; none 0.6 1.4 3.4 7
+1922_ju_w01c: foliage; ground 12 6 14 8; carved 0 8 16 16
+1923_kanban: wood; carved 0 0 5 5; carved 8 0 16 4.6; none 2 10.6 4.8 13.8; none 11 9.4 14 12; none 6 12.4 8 16
+2114_ju_w03c: foliage; ground 0 8 4 12; bark 8 8 16 12; bark 0 12 16 16
+2115_mark_01: none
+2116_mark_02: none; carved 0 0 8 16
+2117_myroom02: rough
+2118_myroom03: block
+2119_myroom04: block; carved 0 3.8 16 5.2; carved 0 8.6 16 10; carved 0 14.6 16 16
+2121_s_yuka: block
+2122_stone01: rough; carved 0 0 8 8; carved 8 0 12 2.6; carved 12 0 16 8; none 8.8 2.6 12 8; none 9.2 8.4 12 14; none 12 10 16 13; none 11 13.8 16 16; carved 8 14 10.8 16
+3479_brick_m2: block
+3480_brick_r: block
+3481_brick_s: block
+3482_brick_s2: block
+3483_bronze: rough; carved 3 0 6 16
+3484_crene: carved; block 0 0 16 3.8
+3485_doors: wood; none 6.2 6.4 7.2 8; carved 8 2 16 16
+3486_earth: ground
+3487_en_gake: none
+3488_en_siba: ground
+3489_ground_2: block
+3490_ju_w02c: foliage; bark 0 4 12 8; ground 12 4 16 8; carved 0 8 16 16
+3492_jun_s: wood
+3493_komono_1: wood; carved 0 0 8 8; none 0 0 1 1; carved 8 0 12 8; carved 12 0 16 0.8; carved 0 8 8 16; none 8 8 12 16; carved 12 9.4 16 16
+3494_komono_2: rough; none 0 0 4 4; wood 4 0 8 16; none 6.4 0 8 8; carved 0 10 4 16; carved 8 0 10 5; none 10 0 12 3; none 8 11 16 16; carved 10.8 8 11.6 11
+3495_komono_3: wood; carved 9 8 14 11; none 0 14 8 16; none 7 8 8 13; none 8 12 16 16
+3496_roof: block
+3497_sin_1: none
+3498_sin_2: rough; carved 0.6 0.6 7.6 7; carved 8.6 0.6 15.6 7; carved 0.6 8.4 7.6 15; carved 8.6 8.4 15.6 15
+3499_stairs: carved
+3500_sto_edg2: block
+3501_sto_edge: block
+3502_sto_pole: rough; carved 10 0 14 16; block 0 0 3 16
+3503_sto_rel1: rough; carved 0 0 16 0.8; block 0 6.6 16 11.4
+3504_sto_rel2: carved
+3505_stone_bl: rough
+3506_stone_gr: rough
+3507_hari: none
+4021_auchi: block
+4022_box: wood; carved 0 0 12 16; none 13 0 16 8; none 13 10 15 14.4
+4023_cho_01: wood; carved 0 0 8 4; none 0 4 4 8; carved 4 8 6.4 12; rough 4 6.4 8 7.4; ground 10 8 16 14; none 3 10 4 12; none 6.4 10.8 9 12; none 8.4 13 10 16; rough 4 12 8 16
+4024_door: carved; none 10.6 0 16 8; none 0 8 8 10
+4025_en_gake: none
+4026_en_siba: ground
+4027_fountain: rough; carved 8 0 15.4 8; carved 3 9 11 12; carved 12.4 7 16 13.4; none 0 1 1.6 8
+4028_hasira_s: rough; carved 0 0 2 16; carved 6 0 8 16; none 8 0 16 7.6; carved 8 7.6 16 12.4
+4030_ju_w09c: foliage; none 8 0 16 8; wood 0 9.6 4 12; wood 4 9.6 8 16; block 0 12 4 15; ground 12 8 16 12
+4031_ju_w11c: foliage; ground 0 8 8 11; wood 0 11 8 16
+4032_kaidan: rough; carved 0 0 16 5; carved 0 10.4 16 11.4
+4033_myroom01: rough; carved 0 0 1.6 16; carved 6 0 9.4 6; none 6 6 9.4 8; none 8.4 8 11 16; wood 11 7 16 13
+4034_nanka: ground
+4035_rengan01: block; carved 1 13.4 7 16; carved 9 13 11 15.4
+4036_rengan03: rough; carved 4 0 6 8; carved 4 7.6 16 9; carved 0 10.6 4 16
+4037_shiro01: rough; carved 6 4 12 8; carved 12 0 16 8; carved 15 10 16 16; carved 0 8 8 9
+4038_stone02: rough; carved 0 0 8 2.6; carved 8 8.4 16 10; carved 0 10.6 8 14; carved 10 12 16 16; carved 8 10.4 12 11.2
+4039_ura_01: none; wood 4 0 11 6; carved 0 10 14 16; none 2 10.4 13 12.6; none 2 13.8 13 15.4
+4040_ura_02: wood; none 0 0 8 8; cloth 8 0 16 8; none 8 8 10 10; none 8 12 12 16; rough 4 12 8 16; carved 5.4 12.4 7.4 15; none 14.8 13 16 16
+4041_waku: rough
+4042_yane: block
+4043_yuka1: mortar
+4044_yuka2: rough
+4045_auc: rough; block 0 0 6 8; carved 6 0 16 4; none 8 10 16 12; carved 0 12 16 16
+4500_j: carved; none 0 3 2 5
+4501_t: rough; carved 0 0 16 4; carved 4 4 9 16; none 12 4 13 10
+4502_g: rough; carved 0 0 16 3.6; carved 0 3.6 8 10; none 8 8 16 9; block 0 10 16 16
+4503_w: none
+4504_u: rough
+4505_m: rough
+4506_h: rough
+4507_e: rough; carved 0 0 4 8; carved 4 0 12 8; wood 0 10 12 16; wood 12 0 16 8; none 8 8 10 12; carved 12 8 16 16
+4508_s: rough; carved 0 0 2 16; carved 6 0 8 16; none 11 0 12 16; carved 12 0 13 16
+4509_p: block
+4510_f: block
+4511_c: none; block 8 0 16 16; none 0 0 8 4; cloth 0 4 4 16; carved 4 4 8 16; none 4.8 5.4 7 8; none 4.6 10.4 6.4 14
+4512_a: none; none 0 0 4 8; carved 4 0 16 8.6; block 0 8.6 16 16
+4513_r: block
+4514_n: rough
+4515_i: cloth; none 8 4 16 8
+4516_d: block; carved 5 0 6 16
+4517_k: wood; none 15 0 16 8; carved 5 0 7.4 4; carved 9 2 11 4.6
+4518_l: carved; none 0 4 8 16; rough 8 4 16 8
+4519_v: rough; carved 0 8 2 16; carved 5.8 10.6 7.4 15.6; block 8 4 16 16
+4520_quf: rock
+4521_myroom01: rough; carved 0 0 1.4 16; carved 6 0 9.4 6; none 6 6 9.4 8; none 8.4 8 11.4 16; wood 11.4 7 16 13
+4522_en_siba: ground
+4523_en_gake: rock
+4524_kabe: rough; block 0 0.8 10 16; block 14 0 16 16; rough 1 5 6 8; rough 0 11 4 16

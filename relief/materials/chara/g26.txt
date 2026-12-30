@@ -1,0 +1,200 @@
+8474_hf_spea5: carved
+4539_hf_speac: carved
+4816_hf_speae: carved
+10073_hf_speaf: carved
+9019_speak_01: carved
+4424_spear9_a: carved
+4815_spear9_c: carved
+3905_spear9_d: carved
+3904_spear_8_: carved
+3648_spear_a: carved
+6956_hf_sti4_: carved
+2676_hf_sti5_: carved
+10109_hf_sti7_: carved
+3150_hf_sti8_: carved
+7963_stick: carved
+8878_stii: carved
+9007_sw_mate: carved
+4534_hf_swo1_: carved
+9260_hf_swo2a: carved
+8876_swo2d: carved
+9553_swo2e: carved
+4598_hf_swo7_: carved
+1746_hf_swod_: carved
+3992_hf_swod_: carved
+7819_hf_swoe_: carved
+10292_swoe_mtd: carved
+3233_hf_swoh_: carved
+9223_swoi_da: carved
+4535_swol: carved
+5932_sword_m_: carved
+9528_sword_p: carved
+8834_typ_swor: carved
+7965_wand: carved
+8751_hf_wand3: carved
+4608_hf_wand6: carved
+4532_wandb: carved
+4533_hf_wandc: carved
+6845_hf_wandd: carved
+4618_hf_wande: carved
+4551_wandf: carved
+7585_wandn: carved
+5041_hf_wani: carved
+9566_wanp_eiu: carved
+10614_wanz_uzu: carved
+5811_weap000_: carved
+5814_weap002_: carved
+5870_weap003_: carved
+5977_weap006_: carved
+5813_weap007_: carved
+5812_weap009_: carved
+5978_weap010_: carved
+5951_weap015_: carved
+8082_wn2hs_g1: carved
+8081_wn2wn_o1: carved
+8835_hf_wnd_o: carved
+8774_hf_boom2: carved
+3438_hf_spea6: carved; wood 2 6 10 10
+7959_spear: carved; wood 0 0 16 2
+10002_spr_d2: carved; none 3 2 11 13; none 0 2 2 16; none 1 0 6 1
+5938_hf_st_b: carved; none 3 4 7 8; none 8 11 12 14; none 1 12 2 14
+9023_st_mate: carved; none 1 0 6 4; none 5 4 10 8
+10050_hf_sti5s: carved; none 0 0 5 10; none 7 5 16 6; none 0 12 16 15
+10252_sti_f_yg: wood; none 3 7 5 10
+3568_stia: none; carved 0 0 2 9; carved 0 11 16 16
+3863_stia_2: none; carved 0 0 2 9; carved 0 11 16 16
+10003_stick_d2: carved; none 5 6 16 16; none 0 2 2 16; none 3 5 7 9
+9922_sw2konio: none
+1935_wand9: none
+9983_hf_sw_sq: carved; none 4 5 6 8; none 8 5 12 8
+9952_swo2g: carved; none 0 3 14 6; none 0 11 12 14
+4527_swo9_s: carved; none 4 2 7 7
+3860_swoi_ad: carved; none 13 10 15 16
+4426_swoi_cer: carved; none 13 10 15 16
+3821_swoi_dk: carved; none 13 10 15 16
+9262_hf_swoz0: carved; none 0 4 3 11
+10067_twcwnd1: carved; none 10 0 16 6
+10031_wa_lamia: carved; none 5 8 8 11
+10005_wan_d2: carved; none 7 4 16 16; none 0 3 2 16; none 3 5 7 9
+10470_wan_lich: rough
+9745_hf_wand2: wood; carved 13 1 16 7; carved 10 10 16 16
+8754_hf_wand5: wood
+8755_hf_wand5: wood
+8756_hf_wand5: wood
+8757_hf_wand5: wood
+8083_ygdra_st: wood
+2680_hf_wand7: carved; none 3 4 13 12
+3092_hf_wand7: carved; none 3 3 13 12
+3093_hf_wand7: carved; none 3 3 14 13
+3094_hf_wand7: carved; none 3 4 12 13
+9024_wand8_si: carved; none 7 6 16 14; none 6 3 12 6
+7438_wand8ra: carved; none 9 8 16 13; none 9 0 16 3
+4848_wand_g: carved; wood 0 0 16 3
+7321_wand_l_c: carved; none 0 0 14 4; none 0 3 7 12; none 14 5 16 12
+3112_hf_wanda: carved; rough 8 0 16 6
+9264_wandq01: carved; none 10 13 14 16
+10463_hf_wands: carved; none 0 3 2 9
+10173_wandy_ke: carved; none 4 8 16 16
+5872_weap001_: carved; none 2 3 7 12
+5871_weap005_: wood; carved 0 4 4 16; carved 5 0 16 4; carved 10 7 16 16; none 0 0 3 4
+9516_boe_pmt: carved; none 0 0 3 3; none 7 9 11 11
+8775_hf_boom2: carved
+8776_hf_boom2: carved
+3149_hf_boom5: carved
+10129_boom7: carved
+8773_hf_boome: carved
+5950_hf_bow2_: carved
+6894_hf_bow4_: carved
+7437_hf_bow5: carved
+10568_bow5_da: carved
+10034_bow_arte: carved
+9532_bow_eiyu: carved
+8976_bow_mate: carved
+8650_camera: carved
+9533_cbw_g_ei: carved
+8977_hf_cro2_: carved
+2686_hf_cro5_: carved
+10569_hf_cro6_: carved
+4176_cro7s: carved
+4542_cro9: carved
+4601_cro9: carved
+4543_croa: carved
+7854_crobs1: carved
+10243_crobs1_d: carved
+10242_croi_exe: carved
+7624_f_bel01: carved
+2687_hf_flu2_: carved
+10570_hf_flu2_: carved
+7350_hf_flu2a: carved
+10086_flu6_mv: carved
+9534_flu_eiyu: carved
+9083_hf_harp1: carved
+9093_hf_harp1: carved
+9095_hf_harp1: carved
+8941_harp1_si: carved
+8285_nabow_01: carved
+8093_nahorn_t: carved
+5815_weap004_: carved
+6741_weap011_: carved
+5961_weap012_: carved
+1576_hf_5rap_: carved
+1577_hf_5rap_: carved
+1578_hf_5rap_: carved
+1565_hf_axe2_: carved
+3901_hf_axe2_: carved
+1544_hf_axe5_: carved
+1591_hf_axe5_: carved
+7322_hf_axe5m: carved
+3903_clawb_ad: carved
+1560_hf_clb2_: carved
+1561_hf_clb2_: carved
+1599_hf_clb7: carved
+8842_boom6: rough
+1749_hf_bow1_: rough; carved 1 0 5 3; wood 0 3 2 16; carved 13 11 16 16
+8777_hf_bow2_: rough; wood 3 1 9 9
+8778_hf_bow2_: wood
+8779_hf_bow2_: wood
+8736_hf_bow3_: wood
+8737_hf_bow3_: wood
+8738_hf_bow3_: wood
+8739_hf_bow3_: wood
+8740_hf_bow3_: wood
+8741_hf_bow3_: wood
+8742_hf_bow3_: wood
+8743_hf_bow3_: wood
+8744_hf_bow3_: wood
+8780_hf_bow3_: wood
+9073_hf_flu2_: wood
+9074_hf_harp1: wood
+9092_hf_harp1: wood
+9094_hf_harp1: wood
+9096_hf_harp1: wood
+8094_na_cb01: wood
+10655_hf_bow2_: rough; carved 11 0 16 10; carved 8 9 16 16
+8745_hf_bow4_: wood; carved 11 5 15 9; carved 0 10 12 16
+10013_bow_iroh: none
+10424_hf_orb_k: none
+11126_clby_mom: none
+9984_bowd_d2: carved; none 6 3 16 13; none 0 1 9 8
+8953_bowd_en: carved; none 0 8 4 14; none 13 8 16 13
+11115_bowi_5se: carved; none 9 0 13 6; none 13 1 16 8; none 0 10 13 16
+8284_bwb_bl01: carved; none 6 8 9 11; none 6 12 14 16
+10244_bwb_blda: carved; none 6 8 9 11; none 6 12 14 16
+8746_hf_cro1_: wood; carved 7 0 16 2; carved 11 2 16 8
+8747_hf_cro1_: wood; carved 8 0 16 2; carved 11 2 16 8
+8748_hf_cro1_: wood; carved 7 0 16 2; carved 11 2 16 8
+8749_hf_cro2_: carved; wood 7 3 13 14
+8750_hf_cro2_: carved; wood 8 7 13 14
+9985_crof_d2: carved; none 0 0 13 7; none 0 8 3 13; none 4 7 9 9; none 4 11 13 15
+8964_crof_en: carved; none 4 4 13 10; none 2 6 5 10; none 10 0 16 4
+8752_hf_flu1_: wood; carved 0 13 16 16
+8753_hf_flu1_: wood; carved 0 13 16 16
+9091_hf_flu2_: wood
+8973_harp4_en: carved; none 5 0 11 5; none 8 5 16 16
+7868_oabow_01: wood; carved 2 3 5 15; carved 11 2 16 11
+3069_th_axe1: carved; wood 10 0 16 4; wood 12 4 16 16
+8781_cat_sld: none; carved 3 0 7 5
+1559_hf_clb1_: rock; carved 9 0 16 16
+1562_hf_clb4_: wood; carved 0 0 16 5
+1563_hf_clb4_: wood; carved 0 0 16 5
+1564_hf_clb5_: wood; carved 6 1 16 5

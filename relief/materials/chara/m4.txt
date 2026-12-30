@@ -1,0 +1,200 @@
+4902_zuu01: rough; none 14 11 16 13
+6202_zuu01: rough; none 14 11 16 13
+4900_zuu02: rough
+6203_zuu02: rough
+4901_zuu03: rough
+6204_zuu03: rough
+4903__bofuobi: none
+4904_bofusnic: none
+505_harthart: none
+504_penguin: cloth
+6991_pen_enp: cloth
+6990_pen_tosk: cloth
+10449_pen_enp_: cloth
+10450_pen_tosk: cloth
+11508_coka00: rough
+11509_coka01: cloth
+687_coriburi: cloth
+689_cori_tsk: none
+688_coriburi: cloth
+3146_bat: rough; none 6 6 10 10
+11501_bat: rough; none 6 6 10 10
+3240_bat4: rough; none 5 6 12 11
+6129_bird00: cloth
+11767_bird00: cloth
+6130_bird01: cloth
+11768_bird01: cloth
+6696_bird03_1: cloth
+6697_bird03_2: cloth
+6695_bird03_3: cloth
+6813_h_q_a00: cloth; none 0 4 3 8
+6814_h_q_a01: cloth; rough 8 0 13 16
+6812_h_q_a02: cloth
+6905_h_q_b00: cloth; none 0 5 3 10
+6906_h_q_b01: cloth; rough 8 0 15 16
+6904_h_q_b02: cloth
+7024_h_q_c00: cloth; none 0 7 4 11
+7025_h_q_c01: cloth; rough 8 2 16 16
+7023_h_q_c02: cloth
+1069_kirin: cloth; rough 0 5 7 9
+11812_tori: cloth
+8492_fet3: none
+10169_goku30: cloth; none 0 0 2 2
+10168_goku31: cloth
+8490_tex00: cloth; none 0 0 2 2
+9214_tex00: cloth; none 0 0 2 2
+8491_tex01: cloth
+9213_tex01: cloth
+3820_cw01: cloth
+3854_cw01a: cloth
+3853_cw01k: cloth
+3855_wa_aka_1: cloth
+3856_wa_mido: cloth
+6128_ahriman: rough
+6912_ahriman: rough
+9300_dth2_p01: carved
+9301_dth2_p02: carved
+2709_damon00: rough
+7003_damon00: rough
+2708_damon01: rough; none 9 1 13 4
+7002_damon01: rough; none 9 1 14 4
+4924_damon3_0: rough
+4925_damon3_1: rough; none 9 1 14 4
+10474_damon6_0: rough
+10475_damon6_1: rough; none 9 1 14 4
+2710_hf_flu2_: wood
+11799_kyojin00: rough; none 10 0 14 4
+11800_kyojin01: rough
+10537_wand3_de: carved
+6632_isu01: carved
+6631_majin: cloth; none 2 2 4 5; carved 0 10 6 12
+1480_isu01: carved
+1479_majin: cloth; carved 0 10 6 12
+7030_n_isu02: carved
+7027_n_majin: cloth; carved 0 10 6 12
+7031_n_majin2: carved
+6969_g_demon0: rough; none 2 5 5 8
+7544_g_demon0: rough; none 11 11 16 16
+6970_g_demon1: rough; none 8 1 12 4
+7545_g_demon1: rough; none 0 9 8 14; none 8 1 13 4
+6968_g_demon2: rough
+7543_g_demon2: rough
+4632_ga01: rock
+6719_ga02: rock
+506_imp: rough; none 4 12 7 14
+507_imp: rough; none 4 12 7 14
+509_imp: rough; none 4 12 7 14; none 0 10 6 13
+508_imp_2: none
+1294_ty_arm: carved
+1295_ty_body0: carved
+1296_ty_face: carved
+1293_ty_parts: carved
+1298_pp01: none
+1299_thu1: none
+1297_tp: none
+1300_win1: none
+525_d_bar0br: none
+6142_mf_tue1: rough
+523_mf_tue2: carved
+6143_mind_f01: cloth
+524_mind_f02: cloth
+10452_mind_f01: cloth
+10453_mind_f02: cloth
+4917_damon4: cloth
+6201_damon2: rough
+6200_damon2_b: rough
+259_minidra: none
+4934_shadow00: rough; none 12 12 14 14
+9579_shadow00: rough; none 12 12 14 14
+11792_shadow00: rough; none 12 12 14 14
+4933_shadow01: rough
+9578_shadow01: rough
+11791_shadow01: rough
+6186__neckfir: none
+6712_hydra2_1: rough
+6713_hydra2_2: rough
+6711_hydra2_3: rough
+6184_hydra_01: rough
+6183_hydra_02: rough
+6185_hydra_03: rough
+6141_fairy00: rough; none 1 2 3 4
+6670_fairy00: rough; none 1 2 4 4
+6137_ryu00: rough; none 3 12 5 14
+6679_ryu00: rough; none 3 12 5 14
+6703_ryu00: rough; none 3 12 5 14
+6136_ryu01: rough
+6678_ryu01: rough
+6702_ryu01: rough
+6138_ryu02: rough
+6677_ryu02: rough
+6701_ryu02: rough
+6139_ryu03: rough
+6680_ryu03: rough
+6700_ryu03: rough
+3039_r_tobich: none
+3037_ryu00: rough; none 3 9 9 14
+3928_ryu00: rough; none 3 12 5 14
+3036_ryu01: rough
+3929_ryu01: rough
+3035_ryu02: rough
+3930_ryu02: rough
+3038_ryu03: rough
+3931_ryu03: rough
+7178_wy2_00: rough
+7547_wy2_00: rough
+12162_wy2_00: rough
+7177_wy2_01: rough
+7548_wy2_01: rough
+12161_wy2_01: rough
+3180_wy3_00: rough
+3179_wy3_01: rough
+1688_minidra: rough; none 0 4 3 11
+12159_minidra: rough; none 0 4 3 11
+5785_mistmoyb: none
+5786_mistmoyc: none
+5782_dadra01: rough
+5783_dadra02: rough
+5784_dadra03: rough
+5781_dadra04: rough
+2698_hf_2hs5_: carved
+2706_hf_cro2_: carved
+2705_hf_cro3_: carved
+2704_hf_cro6_: carved
+2707_hf_flu2_: wood
+2693_hf_clw1_: carved
+2694_hf_clw7_: carved
+2703_hf_bow5: carved; none 0 0 8 16
+2695_hf_scy1_: carved
+2697_hf_scy2_: carved
+2696_hf_scy3: carved
+3241_hf_lshi1: carved
+3243_hf_lshi4: carved
+3244_hf_lshie: carved
+3242_hf_shie3: carved
+2699_hf_spea7: carved
+2701_hf_wand4: wood
+2700_hf_wand5: wood
+2279_gobst: carved
+2273_pk: none
+2272_orkstone: carved
+2277_kameston: carved
+2278_yagston: carved
+11809_ligtgrou: none
+11810_ligtkido: none
+11808_ligtkori: none
+11802_ele: rock; none 0 11 4 13
+6634__e_del01: none
+6635_e1_e_dk2: none
+6637__e_dtb02: none
+6646__a_trg01: none
+6647__a_tsn01: none
+6654_4_i_wawa: none
+6652__i_wsm01: none
+6653__i_wtb02: none
+6633_ele1_ert: rock; none 0 12 2 14
+6645_ele3_th2: none
+6644_ele3_thu: none
+6639_ele_f2: none
+6651_ele_w4: none
+6638_ev: none
+6650_ev: none

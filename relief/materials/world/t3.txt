@@ -1,0 +1,108 @@
+# Tavnazian Safehold, Al Zahbi, Aht Urhgan Whitegate, Nashmau. Checked by eye, 2026-12-27.
+550_gz_wf_01: ground
+551_gz_w_01: rock
+552_gz_f_02: ground
+691_ar_mark: carved
+702_1wavtx: none
+747_ranpu: none
+748_1en: none
+749_2line256: none
+750_3en: none
+751_ringefc: none
+752_tower: none
+776_ar_soc_b: carved
+902_ar_soc: carved
+903_ar_ha: carved
+904_hkhm: none
+905_hkmm: none
+906_hkt2: none
+907_line: none
+908_tsh1: none
+909_tsh2: none
+910_unitg: none; cloth 13 4 16 8
+911_tap: none
+912_roof: block
+913_p: block
+914_k6: block; rough 8 4 13 16
+915_go_kw07: foliage
+916_ga: carved
+917_che2: none; wood 0 0 10 4; carved 10 0 12 16
+918_che: none
+1008_1tki: none
+1076_kei_w05: ground
+1081_abuk: none
+1129_moku: wood; carved 0.6 4 4 9; carved 8 12 12 14; none 12 12 16 14; carved 8 14 16 16
+1130_kgu_bodo: carved; none 8 11 16 13
+1131_tap2: none
+1132_gun_do03: wood; carved 1 0 7 4; carved 9 0 14 7; carved 4 7 16 9; none 0 7 4 9; carved 9 13 16 16
+1158_cld_r01: none
+1217_yy2: block
+1484_1tki: none
+1485_2awa: none
+1486_awa8: none
+1487_downmiz: none
+1488_nanak: none
+1501_smk1: none
+1652_kgu_sh: carved; none 2 6 4 9.6; none 12 10 16 13
+1653_gun_mark: none; wood 0 0 4 16; wood 4 9 16 16
+1859_bgu_do00: carved
+2426_tab_ar: block
+2427_tab_ari: block
+2428_tab_f3: rough
+2429_tab_th: block
+2430_tab_tk: rock; ground 7 0 16 16
+2431_tab_wx2: block; rock 12 0 16 16; rock 0 0 3 16
+2432_tat_k: rock
+2433_tb_dan: block; none 0 11.9 3 13; carved 0 10 3 11.8
+2434_tb_dr: carved; wood 12 0 16 16; wood 4 9 6.4 16
+2435_tb_hata0: cloth; none 0 0 7 16; none 9 1 15 4; none 14.6 0 16 6
+2436_tb_hsr: wood; carved 0 0 4 8; carved 4 0 16 4; none 0 8 8 16
+2437_tb_k01: wood; carved 0 0 4 4; carved 4 6 8 10; carved 8 4 14 6.6; none 13.4 0 16 4; none 4 10 8 14; carved 0 4 4 16; none 8 7 14 8; cloth 6 2 8 6
+2438_tb_k02: wood; none 0 0 8 8; carved 0 10 16 16
+2439_tb_k03: carved; none 0 0 8 4; none 1.4 4.8 6.6 7; none 8 8 16 12
+2440_tb_ki: wood
+2441_tb_ki00: wood
+2442_tb_rr: carved; none 8 5 16 14; none 0 8.8 8 11.2; none 8.4 1.4 10.6 3.6
+2443_tb_sin00: carved
+2444_tb_sin01: carved
+2445_tb_sin02: block; carved 0 0 4 8; carved 3 8 11 10; carved 14 0 16 13
+2446_tb_wa: block
+2447_tb_wk01: foliage
+2448_tb_wk02: foliage
+2468_atorug: rough
+2469_yu: rough
+2593_taki: none
+2771_wood: wood; carved 8 4 10 6; none 10 4.4 16 6; none 10 6 11 9
+2772_nuno2: none; cloth 0.4 1.4 11 11.6; carved 0 12 16 16
+2773_nuno: cloth; none 0 0 8 3; none 0 3 8 12; none 8 3 16 9; carved 0 12 16 16; carved 8 9.4 16 16
+2775_kgu_shro: block; carved 10 0 16 13.6
+2776_kgu_mark: none
+2778_kgu_kai2: rough; carved 0 1.8 16 2.6; carved 0 5 16 6; block 0 6 16 12; carved 0 12 6 16; block 6 12 16 16
+2779_kgu_do02: carved
+2780_kgu_do00: carved
+2781_body: rough
+5256_wez2cld1: none
+5258_wez3mis1: none
+5260_wez4tdr1: none
+5261_wez1sny1: none
+5305_bgu_ami: carved
+5306_bgu_ar01: carved
+5307_bgu_do02: carved
+5308_bgu_hais: block; carved 0.8 2 5.2 10
+5309_bgu_is00: carved; none 2 6 6 16; block 10 2 16 8; none 5.4 6 7 14
+5310_bgu_is01: block; none 3 0 11 8; carved 5 8 11 16; carved 14 0 16 14.8
+5311_bgu_komo: none; carved 6 11.6 16 16; cloth 0 11 6 16
+5312_bgu_mark: none; wood 12 8 16 16
+5313_bgu_sh01: carved
+5315_gun_br01: carved
+5316_gun_ro01: rock
+5317_kai2: rough; carved 0 1.8 16 2.6; carved 0 5 16 6; block 0 6 16 12; carved 0 12 16 16
+5318_runedel: none
+5320_sdefc: none
+6391_shiro: block; carved 10 4 16 13
+6392_gun_mark: none; wood 0 0 4 16; wood 4 8 8 16
+6393_gun_do02: carved
+6394_gun_do00: carved
+6395_kai2: rough; carved 0 1.8 16 2.6; carved 0 5 16 6; block 0 6 16 12; carved 0 13.6 16 16
+6396_kramp: none
+6397_line: none

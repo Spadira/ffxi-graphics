@@ -1,0 +1,143 @@
+# Western and Eastern Adoulin, Celennia Memorial Library, Mog Garden. Checked by eye, 2026-12-27.
+503_whit: none
+555_lamp_k: carved; none 0.4 6.4 7.8 13; none 8.4 4 11.6 16
+609__effhamo: none
+668_yu_w11c: foliage
+745_pal_w02c: foliage; bark 8 0 16 16
+753_kk: none
+818_par_w2: foliage
+819_par_w4: foliage
+820_par_w5: foliage
+821_par_w6: foliage
+822_yu_w15c: bark; none 0 0 4 16
+989_yu_w01c: foliage; bark 0 10 16 16
+1010_tai: none
+1011_tmhk: none
+1045_sibk: none
+1150_ad1yuka: wood
+1210_per_sna: none
+1271_flm0: none
+1466_gya: none
+1467_gyb: none
+1468_gyc: none
+1469_colba: none
+1721_ad_grd5: block
+1723_ad_moku2: wood; carved 1 12 5 16
+1724_ad_rck1: ground
+1725_ad_edg1: block; carved 0 8 16 10.6
+1726_ad_ren3: block
+1727_ad_ten1: rough
+1728_ad_waku1: rough
+1729_ad_twr2: block; carved 0 1.6 16 4; carved 0 10 16 16
+1730_ad_kaa1: rough
+1731_ad_shp1: cloth; none 12 0 16 16
+1732_ad_clf1: rock
+1733_ekm1: none
+1970_ad_wal01: rough
+2392_nam1: none
+2393_tayu: none
+2394_my_ha02: none
+2395_my_kus03: foliage; ground 12 0 16 16
+2396_my_kus04: foliage
+2592_unhu: none
+2619_koke: none
+2620_sizk: none
+2836_ad_fns1: carved
+2837_ad_clg1: carved
+2838_ad_mrk1: none
+2839_ad_moku1: wood; block 0 10 16 16; carved 4 12 10 16
+2840_ad_stn1: carved; block 0 0 2 6
+2841_ad_wal03: rough; wood 0 0 16 2; wood 0 10 16 12; wood 0 14 16 16
+2842_ad_bg1: none
+2844_ad_far1: none
+2845_ad_bg2: none
+2846_ad_box: carved; none 2 8 8 16; wood 0 8 2 16; wood 8 13 16 16
+2847_ad_drt1: none; ground 0 0 11.8 16; rough 12 0 16 16
+2848_ad_moku3: wood; carved 10 0 16 6; carved 10 6 16 14; carved 0 0 8 1.4
+2849_ad_path1: ground
+2850_ad_dor1: carved; none 8.6 7 11 8; none 0 10 4 11; none 4 10 8 16
+2851_ad_dor2: carved
+2852_ad_w03: bark; foliage 12 0 16 8; none 12 4 16 8; ground 8 0 11.6 8
+2853_ad_mon1: rough
+2854_ad_prp5: wood; rough 1 9.8 12 14; none 12.4 0 15.6 8; rough 12.6 10 15.4 14
+2855_ad_pil1: rough; carved 0 3 4 4; carved 0 5.6 4 8; block 12 0 16 16; block 0 8 4 16
+2856_ad_ren1: rough; block 0 10.4 16 16; block 10 8.4 13 12
+2857_ad_mon3: none
+2858_ad_w06: foliage
+2859_ad_mon4: carved
+2860_ad_hata1: none; carved 8 0 10 16; carved 12 0 13.8 16; carved 14 0 16 16
+2861_ad_mon5: wood
+2862_ad_grd1: block; carved 0 8 16 12.6
+2863_ad_san1: wood
+2864_ad_twr1: carved
+2866_ad_turi1: wood; carved 3.8 0 5.6 13; carved 9.6 0 14.4 3.8; carved 9.6 12 14.4 16; carved 10 4 12.4 12
+2867_ad_sok1: wood; carved 0 0 16 8
+2868_ad_prp4: carved; none 5.4 4.6 7.4 7.6; none 12.4 1 14.4 4; none 4 8 8 10; none 8 8 12 12; rough 12 6 16 8; none 5.8 14 8 16
+2869_ad_roof1: carved
+2870_ad_mrk0: none
+2871_ad_sok2: wood; none 6.8 9 9.2 13.6
+2872_awaa: none
+2873_miz0: none
+3331_gwm2: none
+3334_mhouse: none
+3335_ad_win1: carved; none 0.8 0.4 7 16; none 9 0.4 15.4 16
+3336_ad_tua1: foliage
+3337_ad_tes1: rough; carved 0 4.6 16 8
+3338_ad_stn3: carved; block 4.6 3 9.4 8; block 10.6 3 16 10
+3339_ad_skaa0: block
+3340_ad_roof3: carved
+3342_ad_rck2: ground
+3343_ad_pil1: rough; carved 0 2.6 4 3.4; carved 0 7.8 4 16; block 12 0 16 16
+3344_ad_mon2: rough; carved 0.8 3.6 7.6 12.4
+3345_ad_mon1: rough
+3346_ad_moku3: wood; carved 10 0 16 6; carved 10 6 16 14; carved 0 0 8 1.4; none 10 14 16 16
+3348_ad_hod1: block
+3350_ad_duct: rough
+3351_ad_dor3: carved; none 4 10 8 16; none 12 10 16 12; none 12 12 16 16; rough 8 14 12 16; none 0 9 4 10; none 13 0 16 2
+3352_a2_pla08: bark; foliage 0 0 6 16
+3353_a2_pla06: foliage
+3354_a2_pla02: foliage; none 11 0 16 4
+3355_a2_pla01: foliage; bark 10 0 14 8
+3356_a2_obj08: wood; none 0 0 6 8; none 2 8 6 16; carved 0 8 2 16
+3357_a2_obj04: none; rough 0 0 11.8 11
+3358_a2_obj03: carved; none 5.4 0.6 7.2 3.2; none 8.8 1.4 10 4; none 2 14 4 16; none 10.6 10 15 12
+3359_a2_obj02: carved; none 8 9.8 12 12; rough 8 12 14 16
+3360_a2_cstl1: none
+3361_kirapk32: none
+3362_tak2: none
+3363_kkem: none
+3364_miz0: none
+3365_wint: none
+3615_yuka02: wood
+3616_2ad04_1: wood; carved 0 0 16 12
+3617_2ad04_3: none; wood 0 0 4 8; block 4 0 8 8; carved 8 1.6 10.4 7; carved 8 9 10 16; carved 0 8 2 16; wood 8 12 14 16
+3618_2ad04_4: wood; carved 6 8 13 10; carved 6 14 10 16; none 12 0 16 8; none 8 6 13 8; block 0 12.6 9 15.6; none 10 13.4 13 16; carved 13 13 16 16; none 5 10 6.4 12.4
+3619_lib_stn1: block
+5109_kam_frg1: ground
+6692_cyou: none
+6694_pipila: none
+6695_kayaba: none
+6696_arow: none
+6697_my_g03: ground
+6698_my_g04: ground
+6699_my_iwa02: rock
+6700_my_iwa03: rock
+6701_my_kus06: foliage; bark 0 0 8 4; bark 4 4 8 12; none 8 12 12 16
+6702_tex_01: foliage; none 7 0 8 8
+6703_tex_02: wood; carved 3 0 10 7; bark 10 0 16 7.8; none 2 8 14 16; none 10 4 12 8; wood 4 8 6.4 12; wood 8 12 16 16
+6704_yuka00: wood
+6705_kei_kusa: ground
+6706_kei_w06: foliage
+6707_mg_bed: ground; carved 12 0 16 12
+6709_mg_cls: carved; none 0.4 2.6 6 9.4
+6711_mg_fsg: ground
+6712_mg_kabe: rock; ground 12 0 16 16
+6713_mg_si: ground
+6716_mg_w1: foliage; ground 0 0 8 4; bark 0 4 8 8; none 8 12 12 16
+6717_mg_w3: foliage; ground 8 0 16 16
+6721_uaw1: none
+6722_tama: none
+6723_chor: none
+6724_kiwa: none
+6725_shn1: none
+6726_umi1: none

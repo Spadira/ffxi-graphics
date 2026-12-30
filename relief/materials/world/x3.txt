@@ -1,0 +1,443 @@
+525_hik1: none
+526_hik2: none
+547_e_w01c: foliage
+630_hashira1: wood
+631_kabe_pat: wood; none 0 4 16 12
+632_tana: wood; carved 0 8 16 16
+634_e_w02c: foliage
+657_hik01c: carved
+658_hik02c: none
+711_wood03: wood; carved 2 12 13 16
+712_counter: wood; carved 0 10 16 16
+736_kabe_kam: wood
+737_dd_w05c: foliage
+849_2mr_w01c: foliage; none 8 0 12 8; none 10 8 12 16; bark 12 0 16 16
+862_1mr_w02c: foliage; none 8 0 12 7; none 8 11 12 16; bark 12 0 16 16; bark 0 8 8 16
+886_tu_w01c: bark; foliage 0 4 8 16
+919_d_pai_r1: rock
+920_d_pai_r2: rock
+1044_msmk: none
+1047_003: wood; none 8 8 12 12
+1052_sin_w09: foliage
+1053_sin_w08: foliage
+1054_sin_w03: foliage
+1055_cube: none
+1095_db_w03c: foliage
+1096_tu_w02c: foliage
+1133_d_pai_r3: carved; none 2 0 3 4; none 9 0 10 4; none 12 4 13 8; none 0 4 1 5; none 14 4 16 5
+1134_d_pai_r4: carved
+1135_numeri: none
+1159_bas_yag2: none; wood 0 8 16 16
+1160_bas_yag1: carved; rough 8 8 16 16; none 0 11 4 15
+1281_net: none
+1368_yagra: carved; none 6 5 12 8; none 14 0 16 16; none 10 9 14 14; none 0 0 9 6
+1437_ju_all_v: carved; none 12 0 16 16
+1582_e_w03c: foliage
+1649_in_gu05a: wood
+1650_in_gu05g: block
+1651_in_gu05j: carved
+1771_m_con_06: none
+1793_r_2ju02k: block
+1794_r_2ju02h: rough; mortar 6 10 16 16; mortar 13 4 16 10
+1801_hun2: none
+1802_hun3: none
+1804_shipt01k: carved; wood 8 8 16 13; wood 8 0 12 6; wood 12 0 16 4
+1805_shipt05k: carved
+1806_shipt06k: carved; none 0 0 12 6
+1809_shipt11k: none; carved 4 8 8 16
+1810_shipt12k: carved; wood 8 0 12 16; wood 0 2 8 8
+1811_m_obj_38: carved; none 0 0 6 16
+1830_dc_w03c: foliage
+1831_dd_w01c: foliage
+1832_dd_w02c: bark
+1833_dd_w04c: foliage
+1834_dd_w06c: bark
+1835_kowasi_f: rough
+1836_e_w04c: foliage
+1932_m_san_09: carved
+1985_f_w03c: bark; foliage 0 8 8 16
+2027_mr_w_02b: carved
+2029_mr_w_d: carved; wood 8 0 12 8
+2136_ju_all_m: none
+2166_cry_03: rock
+2167_cry_04: rough; none 8 0 12 12
+2169_tile_00: carved
+2170_ue_kabe: rough
+2188_sin_w04a: none
+2242_m_evn_07: none; carved 12 0 16 5; carved 0 8 4 16
+2243_m_san_11: carved; none 0 0 8 8; none 4 8 7 16
+2261_ju_all_l: none
+2269_m_san_06: carved
+2270_m_slf_02: carved; rough 0 0 4 8; wood 0 8 8 16; none 4 0 8 8
+2315_cry_02: rough
+2316_cry_01: rough
+2422_ju_all_h: none; carved 8 10 13 12; carved 0 12 16 16
+2562_hora: none
+2563_bari: none
+2615_m_con_05: none
+2616_m_san_01: carved; none 7 4 10 10; none 3 14 11 16; none 15 0 16 4
+2617_r_3ju02b: none; foliage 0 0 16 8
+2618_r_3ju02e: carved; none 10 0 13 4; none 5 4 7 6; none 13 4 16 8; none 0 8 16 16; none 6 7 16 8
+2665_bougu_01: carved
+2666_bougu_02: carved
+2667_hm_bd_1: carved
+2668_kabe_kam: wood; none 0 0 4 2
+2669_mono_01: none; cloth 0 0 13 8; carved 0 8 8 14; carved 8 8 10 10
+2683_sha1_et5: rough; rock 0 8 16 13
+2685_db_w01c: foliage
+2686_db_w02c: foliage
+2687_db_w04c: foliage
+2688_f_w02c: bark; foliage 0 8 8 16
+2761_in_gu05b: carved; rough 0 3 16 4; rough 0 8 16 16
+2762_in_gu05c: carved; rough 0 0 2 16; rough 4 5 15 7
+2763_in_gu05d: carved; none 0 1 16 4
+2764_in_gu05e: carved; wood 0 8 8 16
+2765_in_gu05f: carved; none 0 0 8 7; none 9 3 16 10; none 0 14 10 16; none 6 10 11 13
+2766_in_gu05h: none; carved 2 12 8 15
+2767_in_gu05i: carved; none 8 0 12 15; none 10 3 12 8; wood 12 0 16 11
+2768_in_gu05k: carved; none 14 0 16 16; none 0 14 14 16
+2769_kama: none
+2882_ad1ob06: wood; none 0 0 3 4; carved 4 0 7 3; none 7 0 11 4; carved 13 0 16 2; none 13 6 16 8; none 0 3 1 8; cloth 11 4 14 9; carved 12 11 16 16; carved 8 12 12 16
+2883_ad1ob05: wood; none 0 0 2 8; carved 6 0 16 4; none 6 4 14 8; cloth 14 4 16 8; carved 8 8 16 16; none 8 10 12 12; none 9 14 11 16; carved 6 12 10 16
+2930_tower_25: carved; none 0 6 4 8; none 0 8 10 11; none 8 0 16 16
+2931_tower_23: none
+2932_tower_21: carved; wood 0 0 4 8; wood 8 0 16 4; rock 0 12 4 16; none 4 8 8 10; none 10 3 12 4; none 8 12 9 15; none 14 11 16 16; wood 12 8 16 12
+2933_tower_19: block; carved 0 2 16 8; none 0 14 16 16
+2934_tower_17: block; carved 0 2 16 8; carved 0 12 12 14; none 8 0 12 4; none 0 14 16 16; none 12 12 16 16
+2935_tower_15: block; carved 0 0 16 3; carved 4 8 16 12; none 2 8 4 12
+2936_tower_13: block; carved 0 2 16 4; carved 0 12 12 16; carved 12 8 15 16; none 12 4 16 8; none 15 8 16 16
+2937_tower_11: none
+2938_tower_10: carved; none 8 0 16 16
+2939_tower_09: block; carved 0 0 8 4; carved 8 4 16 8
+2940_tower_08: carved; none 0 0 4 6
+2941_tower_07: block; none 0 0 16 4
+2942_tower_06: carved; wood 0 0 8 16; block 8 0 16 4
+2943_tower_05: carved; block 12 0 16 14; block 4 10 8 14
+2944_tower_04: none
+2945_tower_03: block; carved 0 0 8 3; carved 8 4 12 16; carved 12 0 16 2
+2946_tower_02: block; carved 8 0 16 16; block 12 8 16 16
+2947_tower_01: block; carved 0 1 16 3
+2948_komono1: none; wood 0 0 4 2; carved 1 2 4 8; wood 4 2 8 8; none 4 0 6 4; none 4 4 6 6; none 6 6 8 12; carved 0 8 4 12; wood 6 12 8 16; carved 0 12 4 16
+2975_1sa02_c: cloth; none 11 0 16 6; rough 0 12 8 16; carved 10 10 16 14; rough 8 14 16 16; none 12 7 16 9
+2976_1sa02_d: cloth; carved 10 0 12 16
+2977_1sa02_e: wood
+2978_1sa02_g: wood
+2979_1sa02_p: wood
+2983_r_2sa03f: wood
+2984_r_1sa01a: wood; carved 0 0 8 4; cloth 0 4 8 8; none 0 9 3 12; carved 8 8 16 14; none 2 9 4 12; none 13 4 16 7; none 8 14 11 16
+3025_e_yasu2: rock; carved 14 0 16 8; carved 0 8 16 16
+3026_r_4ba09a: wood; rock 0 8 4 12; none 8 7 16 10; none 7 9 11 12; carved 0 12 4 16; none 9 13 11 15; none 12 13 16 16; carved 12 10 14 13; none 4 8 7 9
+3027_r_4ba09b: carved
+3028_r_4ba09c: carved
+3092_r_3ju10f: rough
+3093_r_3ju10a: wood; rough 0 0 8 4; block 8 0 12 4; rough 12 0 16 4; carved 12 4 16 8; rough 8 4 12 6; mortar 0 8 8 12; carved 0 12 14 16; none 5 15 7 16; none 14 8 16 16
+3094_r_3ju10b: rough; carved 2 8 8 11; none 8 8 10 11
+3095_r_3ju10c: wood; none 8 0 16 2; none 11 1 16 8; none 8 5 16 8; none 11 8 16 12; none 0 11 4 12; none 6 12 8 15; none 8 12 16 16; carved 0 6 8 8
+3096_r_3ju10d: carved; none 0 0 3 14; none 0 8 6 14; none 5 12 7 14; none 8 14 9 16
+3097_r_3ju10e: carved; none 9 0 16 16; none 0 12 16 16
+3119_da_w01c: none
+3120_da_w02c: none
+3121_da_w03c: none
+3122_da_w04c: none
+3177_buki_01: carved
+3178_buki_02: carved
+3179_buki_03: carved; none 4 1 8 8; cloth 8 0 16 8
+3180_mono_01: none; cloth 0 0 13 8; carved 0 8 16 10
+3186_tu_w02xc: foliage
+3248_g_06tetu: carved; none 0 14 4 16
+3249_g_06ki: wood; carved 0 0 16 2
+3250_g_06nuno: none
+3251_g_06ten: carved; none 0 0 16 6
+3252_g_06etc: none; carved 0 2 4 4; carved 0 10 8 16; carved 8 10 16 14
+3253_g_06tubo: carved; none 12 8 16 12; wood 0 12 16 16
+3254_g_06_a: none; carved 9 0 13 5
+3372_ad1ob16: carved; none 8 0 12 3; none 13 0 16 3; none 9 5 12 9; none 14 7 16 9; rock 14 9 16 11; wood 0 0 7 4; wood 0 8 4 16; none 8 11 12 12
+3373_ad1ob15: carved; none 0 8 2 16; none 3 6 8 8; none 12 0 14 2; none 10 11 14 14; none 14 12 16 15; wood 2 8 6 15; wood 0 0 4 4; wood 10 8 14 11; none 10 14 16 16
+3374_ad1ob13: wood; carved 0 8 8 15; carved 8 0 12 14; none 12 0 16 13
+3536_be10_te: carved
+3537_be10_mo: wood; block 8 7 16 11; rock 0 8 4 12; none 7 9 11 12; none 4 8 7 9; carved 0 12 4 16; carved 12 11 14 13; none 9 13 11 15; none 12 13 16 16
+3538_tetu_04: carved
+3598_ju10_kab: block; carved 0 0 16 3; carved 0 9 16 16
+3599_ju10_ob0: block; carved 0 1 16 4; carved 0 4 8 8; carved 0 12 12 15; carved 12 8 16 14
+3600_ju10_ob1: carved; foliage 0 2 4 8; none 4 4 16 7; none 8 2 12 4; none 0 9 8 16
+3601_ju10_ob2: carved; none 4 2 8 4
+3602_ju10_ob3: carved; none 0 11 16 16; none 6 8 16 16
+3603_ju10_yuk: block; none 8 9 16 13; none 0 12 16 15
+3608_komo_f: none; wood 0 6 8 13
+3609_r_3ju11a: none; wood 6 0 12 6; carved 12 0 16 4; carved 13 6 16 12
+3610_r_3ju11b: carved; none 12 0 16 2; none 9 4 14 16; carved 5 8 9 16; none 12 0 14 8
+3611_r_3ju11d: carved; none 6 8 8 11
+3612_r_3ju11e: rough; none 0 11 16 16
+3613_r_3ju11f: carved; none 10 0 16 16
+3614_r_3ju11x: none; wood 0 6 12 13; wood 12 0 16 5
+3662_m_obj_33: carved; none 0 0 8 16
+3676_m_obj_31: none; foliage 0 0 16 4; carved 8 12 16 16; carved 0 4 4 6
+3716_mono_01: none; cloth 0 0 8 4; wood 0 4 12 6; carved 6 8 16 10; cloth 0 8 6 14
+3717_mono_02: wood; rough 4 4 10 8; carved 10 0 14 8; none 14 0 16 8; none 12 8 16 10; none 0 8 4 13; none 8 0 10 4; carved 0 13 6 16; none 8 8 12 10
+3752_dd_w03c: foliage
+3780_g_07etc: carved
+3781_g_07ki: carved; wood 0 0 3 8; wood 7 0 15 2
+3782_g_07ten: carved; none 0 0 8 6; none 3 10 8 15
+3783_g_07a: none; wood 0 8 8 16
+3784_d_pai_g0: carved; rock 8 8 16 16
+3785_d_pai_g1: rough; carved 0 0 8 4; carved 0 0 4 10; none 2 8 4 10
+3786_e_at_wa3: carved; none 3 0 6 6; rough 0 8 8 16; none 8 0 11 16
+3787_e_at_dor: carved
+3788_e_at_fl1: rough
+3789_e_at_i: carved; none 10 0 16 16; none 0 13 4 16
+3790_e_at_jy1: none; block 0 0 4 16
+3791_e_at_jy2: none
+3792_e_at_cur: none; carved 8 0 12 2
+3793_e_at_wa2: carved; rough 0 0 8 8; none 12 12 16 14
+3794_e_at_wa1: carved; rough 0 3 8 13
+3795_e_at_wa4: carved; block 4 0 16 6; block 0 0 4 16; carved 0 3 4 6; carved 0 11 4 14
+3796_e_at_wa5: block
+3892_m_bed11d: wood; none 0 3 16 8; none 0 12 4 16; none 8 12 16 16
+3893_mr_w_01b: wood
+3894_mr_w_01c: rough
+3895_mr_w_01y: wood
+3896_my_kab02: rough
+3897_my_kab03: rough
+3898_my_sun01: ground
+3899_nuno: none
+3900_tex_01: foliage
+3901_tex_02: foliage; bark 4 0 8 8; bark 12 8 14 12
+3902_tex_03: wood; carved 0 0 5 5; rough 0 5 4 16; none 8 0 16 2; carved 8 2 16 4; none 11 4 12 6; carved 8 8 10 14; rough 8 14 16 16
+3903_tex_04: wood; cloth 3 0 7 4; carved 8 0 13 3; rough 0 1 3 4; carved 0 4 3 8; cloth 3 4 7 8; cloth 0 8 8 12; carved 13 8 16 14; carved 0 12 8 16
+3904_wi_tub: rough; carved 7 4 16 11
+3906_kabe00: block
+3912_ad1ob19: wood; none 0 0 2 16; none 8 2 12 5; none 11 8 16 16; carved 4 0 8 4; carved 8 5 12 7
+3913_ad1ob13: carved; none 14 6 16 10
+3914_ad1ob12: carved; foliage 8 0 15 16; none 7 8 9 16; none 12 8 16 16; none 0 6 4 8; none 0 12 2 16
+3915_ad1ob10: carved; none 8 0 11 2; none 14 0 16 4; none 6 2 10 4; none 5 4 7 8; none 0 12 4 16; none 7 15 11 16; none 14 7 16 14
+3917_wt_01c: foliage; bark 0 8 16 16
+3919_stone2: rock
+3920_stone1: rock
+3921_stone: rock
+3922_s00_jew: rough; block 0 0 8 8; wood 8 0 16 4; wood 0 8 8 10; block 0 14 6 16; rock 8 13 16 16; none 6 14 8 16
+3924_kenzou: rock; wood 0 0 12 8; none 12 0 16 8
+3928_jimen_00: ground
+4127_r_3ju12a: carved; none 0 0 2 4; none 8 0 16 4; none 8 4 11 8; none 14 4 16 8; none 0 10 5 16; none 2 8 8 10; carved 6 8 8 10
+4128_ju_all_o: wood; carved 8 2 16 5; none 11 6 15 8; none 10 10 16 16
+4159_m_obj_01: carved; none 0 0 4 16; none 4 0 6 2; bark 6 0 8 8; none 8 0 16 12; none 12 14 16 16; none 6 12 8 16
+4172_m_fgr_24: carved
+4200_mono_01: none; cloth 0 0 8 4; wood 0 4 12 6; carved 6 8 16 10; cloth 0 8 6 11
+4201_mono_02: carved; none 3 0 7 7; none 14 0 16 7; none 0 7 10 8; none 10 8 13 12; none 13 10 16 14
+4240_bas1: rough
+4241_cry_01: rough; none 0 6 16 10; none 0 12 8 14
+4242_cry_02: rough
+4243_etc_a: rough
+4244_etc4: rough
+4246_kabe: rough; block 0 8 16 14
+4247_kowasi_f: rough
+4248_sin_jira: none
+4249_sin_kabe: none
+4250_sin_yuka: none
+4251_1uturoo: none
+4252_2uturoo: none
+4253_bray: none
+4255_cyfeph: none
+4256_1awatx: none
+4290_g_08kuda: none
+4291_g_08isi: block
+4292_g_08kama: carved
+4294_g_08etc: carved; none 4 0 7 2; none 3 2 7 6; none 4 6 16 8; none 6 0 7 6; none 10 8 16 11; none 10 9 13 12; none 13 11 16 16; none 10 12 14 15; none 7 13 9 16; rock 8 12 10 15; none 0 4 3 9
+4295_g_08ten: carved; none 0 0 16 6
+4296_g_08a: carved
+4297_gu_08b: carved; none 8 0 12 2; none 11 3 14 12; none 0 8 8 12
+4298_d_pai03s: rock
+4381_ad2ob01: wood; none 0 0 2 8; none 6 4 8 6; carved 6 6 8 8; none 8 3 14 5; none 10 6 12 10; carved 14 3 16 16; carved 8 8 10 10; carved 8 10 16 16; none 10 8 12 10
+4382_ad2ob02: wood; none 0 0 3 5; none 4 0 11 6; carved 11 0 16 7; carved 4 4 9 10; carved 9 6 13 12; carved 13 7 16 13; none 12 13 16 16; carved 8 12 12 16; none 5 10 8 14
+4383_ad2ob03: wood; none 0 8 12 12; none 12 1 14 6
+4384_ad2ob04: carved; none 2 2 10 7
+4386_wall03: block
+4387_window01: carved
+4389_tex_01: carved; none 0 0 4 7; none 0 4 4 7; none 12 7 16 8; none 4 8 6 12
+4390_tex_02: carved; wood 4 4 11 8
+4391_tex_03: wood; carved 0 0 8 8; none 10 5 16 9; carved 8 3 16 5; none 10 9 16 16; none 6 12 10 16; none 0 14 6 16; carved 1 8 4 12
+4392_wall01: rough; block 8 8 16 16; block 4 2 12 8
+4572_itomk: wood; cloth 0 12 16 16
+4573_4wi01_b: cloth; none 6 2 13 8; wood 0 8 16 12
+4574_4wi01_a: none
+4575_kamad1: block; rough 10 0 16 16
+4576_ori2: none; cloth 0 0 16 8; cloth 10 10 16 16; cloth 0 12 8 16; carved 8 10 10 16
+4581_r_3ju05a: none; cloth 0 0 4 6; cloth 10 3 16 6; cloth 10 10 16 16; carved 8 10 10 16
+4582_r_3ju05b: carved; none 0 0 8 4; none 0 4 16 8; wood 0 8 8 12
+4584_ju_all_t: rough; none 0 8 16 16
+4585_ju_all_u: carved
+4586_ice: none
+4587_pk01: none
+4588_hhn: none
+4589_ht: none
+4590_s002: none
+4655_mono_02: cloth; carved 4 0 8 5; wood 8 0 16 2; none 8 2 12 5; rough 12 2 16 6; none 0 6 7 9; carved 7 6 10 9; none 10 6 16 8; none 0 9 7 16; none 8 9 12 12; none 7 10 10 12; wood 12 9 16 12; carved 11 13 16 16
+4656_mono_01: none; wood 0 0 16 2; cloth 10 4 15 7; cloth 0 8 4 12; carved 0 12 10 14; cloth 12 8 16 12
+4738_kabe_bd4: rough; carved 0 2 16 11
+4739_kabe_bd3: rough; none 0 2 8 4; none 8 0 16 7
+4740_kabe_bd2: rough; none 4 0 8 16; none 9 0 16 8; none 10 8 13 16
+4741_etc_a: rough; carved 0 14 16 16
+4742_kowasi_f: rough
+4744_kab1: rough
+4745_yuka: none
+4751_sin_w04d: none
+4755_in_gu01b: block; carved 0 0 16 4; carved 0 8 16 10; carved 0 12 16 16
+4756_in_gu01c: carved
+4758_in_gu01e: rough; carved 0 4 16 6; none 0 6 2 8; carved 3 6 5 12; carved 8 8 16 11; carved 0 14 8 16
+4759_in_gu01f: rough; carved 0 4 8 7; none 8 4 16 8
+4760_in_gu01g: carved; rough 0 0 16 4; none 0 8 8 13; rough 8 8 16 12
+4761_in_gu01h: carved
+4762_dsea: none
+4763_g_09etc: carved; none 0 0 6 2; none 8 8 9 15
+4764_g_09ki: wood; none 0 0 3 8
+4765_g_09ki2: wood; carved 12 0 16 16
+4766_g_09mado: carved; wood 0 0 6 2; none 14 0 16 2; none 14 7 16 16; none 6 13 12 16; none 6 12 8 14; block 7 8 13 14
+4767_g_09ten: carved; none 3 0 8 6
+4768_g_09_a: carved; block 0 0 5 16; wood 9 1 15 9
+4905_ad2ob07: wood; none 7 0 14 2; carved 0 4 6 8; none 6 0 8 4; none 4 6 6 8; none 14 4 16 8; none 8 8 10 16; carved 0 8 8 16; none 11 2 16 4; carved 7 6 11 8; carved 1 0 4 2
+4906_ad2ob08: carved
+4907_ad2ob09: wood; none 0 0 6 6; none 5 2 8 8; none 3 9 8 16; none 5 5 12 8; none 0 11 3 16; carved 0 6 5 9; none 12 7 16 9; carved 8 9 16 12; carved 7 0 9 3; carved 9 3 12 5
+4908_ad2ob11: wood; carved 0 0 12 9; none 2 1 11 7; carved 0 9 3 16
+4909_ad2ob12: wood
+5089_ju_all_w: none; carved 12 0 16 11; carved 0 12 8 16
+5090_r_3ju06d: none; carved 7 0 15 4; foliage 4 8 16 16
+5092_r_3ju06a: carved; none 0 0 9 4; none 9 2 10 5; none 12 4 16 12; none 4 10 6 16; none 6 13 12 16
+5093_r_3ju06b: carved; none 0 4 10 16
+5094_r_3ju06c: none
+5095_unit3201: none; rough 8 0 16 12; carved 4 0 9 8
+5146_m_obj_03: carved
+5153_m_obj_34: none; carved 12 0 16 12
+5193_mono_02: carved; none 3 6 9 8; none 0 9 5 12; none 0 12 6 16; wood 0 6 3 9
+5194_mono_01: none; cloth 0 0 4 6; cloth 8 0 16 4; cloth 0 4 8 6; carved 0 12 10 14
+5195_hashira2: none
+5196_r_no1_02: wood; carved 0 12 16 16
+5197_r_no1_04: wood; none 0 0 16 4
+5198_r_no1_03: carved; none 10 4 16 8; none 8 9 16 12; none 0 14 8 16; wood 0 12 8 14
+5199_r_no1_01: wood; carved 0 12 16 16
+5200_r_no1_00: wood; none 0 0 16 2; none 4 2 16 4; none 0 4 16 8; carved 0 8 8 16; none 11 11 16 16; none 7 10 10 12; none 3 12 5 15
+5241_tu_w07c: foliage
+5322_in_count: carved; wood 0 2 16 8
+5323_in_isi1: block; carved 0 14 16 16; carved 1 3 4 8; carved 0 8 6 9
+5324_in_isi2: block
+5325_in_kinzo: carved
+5326_in_mok: carved; none 8 2 14 8; none 0 8 6 16; rough 6 12 16 16; none 14 0 16 2; none 12 7 14 11
+5327_in_nuno: none
+5329_in_tizu: none
+5485_r_1sa15x: wood; carved 0 0 8 8; none 8 0 12 3; none 2 10 7 16; cloth 13 12 16 16; none 9 10 13 16
+5486_k_ch: carved; none 0 8 7 13; wood 0 14 16 16
+5592_ju_all_x: carved; none 0 0 7 7; none 9 4 14 6
+5593_r_3ju07a: wood; mortar 0 0 8 4; none 0 4 4 8; rock 4 4 10 8; rough 8 8 16 16; none 8 2 16 8; none 0 12 6 13; carved 10 2 12 4; carved 0 8 4 12
+5594_r_3ju07b: wood; none 4 7 6 12; none 0 11 6 12; none 8 5 16 8; none 11 2 12 6; none 12 7 16 12; carved 8 8 12 12; rock 13 0 16 2; none 12 13 16 16; carved 4 12 12 16; carved 0 6 6 8; none 13 5 16 8
+5595_r_3ju07c: wood; none 0 1 2 4; none 1 3 15 7; none 10 6 15 10; none 9 10 10 12; none 1 14 7 15
+5704_r_no2_00: wood; carved 0 0 8 4; carved 8 1 16 5; none 0 6 8 12; none 8 6 12 9; none 12 5 16 7
+5705_r_no2_01: wood; carved 0 12 16 16
+5706_r_no2_02: wood; none 11 7 16 8
+5707_r_no2_03: wood; cloth 0 4 7 6; cloth 8 8 15 10; none 9 12 15 16; carved 0 0 16 4
+5712_li00: none
+5713_grass2: foliage
+5714_iwa: rock
+5736_cry_04: rough; none 2 0 12 16
+5796_in_2g3c1: carved
+5797_in_2g3c2: carved
+5798_in_2g3c3: carved
+5799_in_2g3d2: carved; none 11 0 16 16
+5800_in_2g3f1: none
+5801_in_2g3f2: none
+5802_in_2g3f3: none
+5803_in_2g3h1: block; carved 13 0 16 16
+5804_in_2g3h2: carved
+5805_in_2g3o1: carved
+5806_in_2g3s2: rough; block 0 8 16 14
+5807_in_2g3s3: carved
+5808_in_2g3s4: carved; rough 0 6 16 9; rough 0 13 16 16
+5809_in_2g3w1: rough; carved 0 0 1 16; carved 7 0 9 16; carved 0 0 16 2
+5810_in_2g3w2: block
+5811_in_2g3y1: block
+5812_in_2g3s1: block
+5813_in_2g3t1: ground
+5814_klineefc: none
+5815_ekrgglow: none
+5993_cloth02: none
+5994_cloth: none
+5995_e_adg01: rough; carved 12 7 16 16; carved 0 1 8 11
+5996_e_adg02: block
+5997_e_adg03: block
+5998_e_isi02: rough; carved 5 4 16 14
+5999_e_isi: rough
+6000_e_obj02: carved; none 4 8 7 16
+6001_e_obj03: none
+6002_e_obj04: none
+6003_e_obj05: carved; wood 2 1 9 14; none 13 2 16 5; none 12 12 16 15
+6004_e_obj06: carved; none 11 1 15 8
+6005_e_obj07: rough
+6006_e_obj08: carved
+6007_e_obj09: none
+6008_e_obj10: carved
+6009_e_obj11: carved
+6010_e_obj12: wood; none 0 12 16 16
+6011_e_obj13: none; carved 13 0 16 16
+6012_e_pil01: block
+6014_f01: foliage
+6015_f01b1: none
+6016_hasira: rough; carved 0 0 8 16
+6017_j_w05c: foliage
+6019_kabe1: block; none 0 0 16 3; carved 0 3 16 4
+6020_kabe3: rough; block 12 2 16 14
+6022_kabin_03: none; carved 4 0 8 6; carved 10 8 16 16
+6023_m_con_04: carved; none 0 0 8 8
+6024_markbase: none
+6027_or_w11c: foliage
+6029_t_edge: rough
+6031_yuka1: block; none 0 0 4 16
+6032_lanp: none
+6033_wav1: none
+6034_wav6: none
+6035_wuv1: none
+6072_6_ju38_b: none; wood 0 2 3 4; carved 9 1 16 4; carved 4 6 9 9; carved 12 12 16 16
+6147_ba214_a: none; wood 0 0 4 4; cloth 0 5 6 11; cloth 6 5 8 11; wood 8 9 15 13; wood 0 13 2 16; wood 5 13 8 16; carved 2 13 5 15; wood 0 11 8 13
+6148_ba214_b: none; wood 0 0 5 2; cloth 4 4 7 8
+6149_ba214_c: wood; carved 0 0 4 2; none 0 13 8 16; none 12 10 16 16; none 8 13 12 16
+6150_mesi: none
+6151_mesi1: none
+6152_ba07_te: carved
+6153_mono_03: none; carved 12 6 16 10; wood 10 10 13 16
+6160_m_evn_11: none; cloth 0 0 6 5; cloth 6 0 12 6
+6178_tana: carved; none 0 5 4 8; none 5 1 8 3; none 8 3 12 15; carved 8 10 10 14; none 0 8 6 14; none 8 14 10 16; none 12 0 16 16; wood 0 0 4 5; wood 0 14 6 16; none 6 14 8 16
+6186_kitc2: rough; wood 0 0 4 6; none 4 0 16 5; cloth 8 0 12 2; block 8 6 16 9; rough 4 4 8 6
+6187_tar_8_4: none; wood 2 0 7 4; wood 13 12 16 16; carved 8 8 10 12
+6188_taru_05: wood; none 8 8 16 10
+6217_hari: none; carved 10 8 16 16
+6218_ju38_a: wood; none 0 0 5 1; none 5 1 10 4; mortar 0 4 16 8; carved 8 12 16 16
+6220_ju38_c: carved; rough 0 5 16 8
+6221_ju38_d: none
+6222_kazari2: none
+6223_kobako: none; carved 0 8 14 13
+6254_m_obj_32: carved; none 2 0 9 8; none 11 0 16 4
+6263_m_obj_30: none; carved 0 12 4 16
+6286_mono_01: none; cloth 0 4 4 7; rough 4 4 8 8; cloth 5 8 7 12; cloth 13 8 16 10; carved 8 12 13 14; carved 8 4 10 6
+6295_cl2: rough; none 0 0 4 8; mortar 4 0 7 8
+6297_ene: none
+6298_suny_a01: none
+6341_kowasid4: rough
+6342_kowasid1: rock
+6343_kowasid2: rock
+6344_kowasid3: rough
+6399_in_gu04c: carved; rough 0 0 2 16; rough 4 5 15 7
+6400_in_gu04d: carved; wood 0 0 16 1
+6401_in_gu04e: carved; none 0 14 7 16
+6402_in_gu04f: carved; none 0 3 3 7; none 5 3 8 7; none 9 2 16 10
+6403_in_gu04h: none; carved 2 12 8 15
+6404_in_gu04i: carved; none 7 0 12 16; none 2 4 7 14; wood 12 0 16 11
+6499_steam: none
+6501_smke: none
+6502_iwat: rock
+6503_ad1ob02: wood; none 0 8 2 16; carved 4 0 6 4; none 7 0 8 1; none 3 8 7 10; none 10 8 13 12; carved 10 4 12 8; carved 5 12 8 15; cloth 4 12 6 16; carved 14 8 16 12
+6504_ad1ob03: wood; none 8 4 16 6; none 0 6 16 8; carved 12 0 16 2; none 12 2 16 4; carved 4 0 7 6; carved 12 8 16 12; carved 6 8 8 12; none 0 14 2 16
+6553_r_1sa17x: carved; none 1 0 5 7; none 13 0 16 5; cloth 13 5 16 13
+6554_r_1sa17y: carved; none 8 0 16 16; wood 8 0 14 8
+6682_r_3ju02z: none
+6683_r_3ju02a: rough; carved 2 0 5 3; carved 6 0 10 3; none 10 0 16 3; carved 0 9 16 16
+6684_r_3ju02c: none; carved 4 10 12 13
+6685_r_3ju02g: none
+6686_r_3ju02h: none; carved 10 0 16 12
+6687_unit3200: carved; none 0 8 4 12; none 0 12 4 14; wood 0 0 13 4
+6688_r_2ju06n: carved; none 8 0 16 8

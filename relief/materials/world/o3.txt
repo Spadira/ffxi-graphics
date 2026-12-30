@@ -1,0 +1,195 @@
+# Zi'Tah, Ro'Maeve, Yuhtunga, Yhoator, Ru'Aun, Carpenters', Bibiki, Uleguerand, Attohwa, Lufaise, Misareaux. By eye, 2026-12-27.
+501_tu_w06c: foliage
+535_zil_h2: rough
+610_del_etc4: rough; none 0 0 16 16
+650_kowasi_e: rough
+667_kazan: rock; ground 0 8 16 16
+669_yut_ki2: bark
+718_delkabe1: rough
+746_par_w3: foliage; none 8 0 16 16
+764_yu_w09c: foliage
+765_jug_wk01: foliage
+766_jug_wk02: foliage
+767_jug_wk03: foliage
+768_jug_wk04: foliage
+769_jug_wk05: foliage
+770_jug_wk06: foliage
+882_tenjo: foliage
+883_yu_w10c: foliage; bark 0 0 16 4
+884_sha1_cry: rough; none 0 0 8 16
+885_sha1_kw0: rough
+892_fu_wbox: wood; carved 0 0 16 16
+893_fu_wtaru: wood
+987_per_nuno: none
+988_tu_w04c: foliage
+1041_gass: none
+1049_ightkira: none
+1082_unacoisi: none
+1083_amawasun: none
+1088_kabe_ki: bark
+1091_yu_w04c: foliage
+1092_yu_w07c: foliage
+1093_yu_w15c: bark; none 0 0 4 16
+1094_sha1_et0: rough; none 0 0 16 3
+1109_tb_ha02: foliage; bark 4 0 6 16
+1166_tb_ha01: foliage; bark 12 8 14 16; none 14 8 16 12
+1167_tab_has1: wood; carved 13 0 16 16
+1168_rat_w02c: bark; foliage 0 0 4 8; none 4 0 8 4; ground 4 4 8 8; ground 0 13.8 8 16
+1169_lat_wf: ground; rock 0 0 16 4.4
+1194_freez: none
+1195_fusigi: none
+1196_xar_f2: ground
+1198_xar_wll3: rock
+1205_ball: wood
+1206_mal_kom2: wood; carved 0 0 4 6; carved 4 0 8 6; carved 0 6 4 8; none 2 8 4 12; carved 0 12 2 14; carved 8 10 10 14; none 10 10 16 14
+1207_pal_w04c: foliage; none 8 8 16 16
+1208_par_w1: foliage; ground 0 0 8 4; bark 0 4 8 8; none 8 8 12 16
+1209_per_kabe: rock; ground 12 0 16 16
+1211_sh_wood2: wood
+1212_yuh1: none
+1213_kuro: none
+1214_yuh2: none
+1218_lgefc: none
+1287_kowasi_f: rough
+1306_ret_w: ground
+1440_li_izu: rock
+1490_h_eli_w3: rock
+1491_obj_00: foliage
+1492_obj_01: none
+1493_obj_02: foliage; bark 8 0 16 16
+1494_obj_03: none
+1495_obj_05: none
+1496_obj_06: bark; none 0 14 8 16
+1497_el_kasek: rock
+1498_dksmawak: none
+1499_dkrsmk: none
+1521_ten: block
+1522_shita1: block
+1523_kabe_01: block; carved 9.6 12 16 16; none 10 4.4 12 6
+1538_iwa: rock
+1539_kusa: ground
+1540_sign: wood; carved 8 0 16 8; none 0 0.6 8 6; none 8 8 16 16
+1541_taki: rock
+1542_ug_w01c: foliage
+1543_ug_w03c: foliage
+1544_ug_w04c: foliage; carved 8 0 12 12
+1545_uga_yuka: block
+1546_yu_w01c: foliage; bark 0 10 16 16
+1547_yu_w02c: foliage
+1548_yu_w03c: bark; foliage 0 0 16 7; foliage 12 7 16 16
+1549_yu_w05c: foliage
+1550_yu_w06c: foliage; bark 0 4 10 16
+1552_yu_w12c: foliage
+1553_yu_w13c: foliage
+1554_yu_w14ac: foliage
+1555_yu_w17c: foliage
+1556_yu_w18c: foliage; none 6 8 16 16; none 0 12 6 16
+1557_yu_w22c: foliage
+1558_yuka: ground
+1559_reflcho1: none
+1560_reflcho2: none
+1561_wasi01: none
+1562_yu_w20c: none
+1569_sh_li1: rough; none 3 0 16 16
+1570_sh_mu1: rock; none 0 0 16 2; none 0 13.6 16 16
+1571_sh_w01c: foliage
+1572_sh_w02c: bark
+1574_sha1_ets: rough; none 0 0 5.4 16; none 10.4 0 16 16
+1577_sha1_kw1: rough; none 2 1 15 16
+1578_sha1_kw2: rough
+1580_sha1_yu0: rough
+1581_sha1_yu1: rough
+1772_kumokum0: none
+1773_kumokum1: none
+1774_ba_wal01: rock
+1775_t_door02: carved
+1776_t_door01: block; none 3.6 6.4 12 8.8; none 12 0 16 8; none 3.6 12.6 8.6 16
+1777_syokudai: wood; rough 11 4 16 16
+1845_ebi: ground
+1846_ice: rough
+1847_jyu: ground
+1848_lake: rough
+1868_h_eli_wf: rock; ground 0 0 10 16
+2162_tab_ita1: wood
+2163_tab_wm01: wood; carved 4 0 8 8; carved 8 0 16 16
+2164_tb_komo: wood; carved 3 0 8 4; none 0 0 3 4; carved 8 0 14 6; none 8 6 12 9; none 12 12 16 16; rough 8 10 12 16
+2272_tbitex: none
+2274_birdtx: none
+2277_owltex: none
+2278_hebikun: none
+2453_obj_04: none
+2454_natitans: none
+2455_airtex: none
+2456_kortex: none
+2457_hrktex: none
+2670_awa64: none
+2671_tkmizzu: none
+2673_ug_mark: block; carved 0 0 16 4; carved 8 4 16 8; carved 8 12 16 16
+2674_uga_kabe: block
+2675_uga_mado: carved
+2676_wood_dai: wood; none 4 10.4 16 13
+2677_yu_g01: wood; foliage 0 0 4 4; carved 4 0 8 12; ground 8 0 16 8; none 6 4 8 12; none 8 9 16 12; bark 0 12 16 16
+2678_yu_w21c: bark; none 8 0 16 16
+2682_sha1_et4: rough; none 5.4 0 8 6; none 12 0 14.4 6; none 0 6 6 16
+3753_alb_fg1: ground
+3754_door: carved; rough 8 0 16 16; none 8.2 5.8 14 11.4
+4221_tab_suna: ground
+4222_tab_town: none
+4223_ikkm: none
+4637_li_munt1: rock
+4638_re_tou: ground
+4639_ret_f: ground
+4640_ret_kiw1: ground
+4641_ret_kus2: ground
+4642_ret_kusa: ground
+4643_ret_tr1: bark
+4644_ret_tr2: bark
+4646_ret_w02: ground
+4647_rt_w01c: foliage; bark 2 2 4 8; bark 8 8 9 16
+4648_rt_w02c: foliage; bark 8 0 12 4; bark 12 0 16 16
+4649_rt_w03c: foliage; bark 8 0 16 16
+4650_rt_w04c: foliage
+4651_rt_w05c: foliage; bark 8 0 16 16
+4652_rt_w06c: bark
+4653_rt_w07c: ground
+4654_s_enk: rough
+4688_ayuchan: none
+4693_niji: none
+4694_yuh1: none
+5201_step: rough
+5202_tou_t1: ground; none 0 12 8 16
+5203_tu_l01: rough; none 4 0 16 3.4; carved 4 4 8 8; none 8 5 16 9.6; none 4 8 8 10; none 0 12 12 16
+5204_tu_l02: none
+5205_tu_wl01c: foliage; ground 0 0 12 4
+5206_tur_e4: none
+5207_tur_f: ground
+5208_tur_tar2: rough
+5209_tur_tare: rough; ground 0 0 16 2; none 1 8.6 7 13.4
+5210_tur_w2: rough; foliage 12 0 16 8; none 12 8 16 16; none 0 0 12 3; none 0 13 12 16
+5211_turia_w: none
+5212_war: rough; none 0 0 16 16
+5213_light01: none
+5214_ef_door: rough
+5242_gld_wm01: ground; none 10 8 16 16
+5243_gld_wm02: none
+5244_gld_wm03: foliage
+5245_gld_wnet: ground
+5246_jug_ita: wood; rough 13 0 16 4; carved 13 4 16 16
+5247_jug_wa02: foliage; bark 8 0 12 12; bark 12 4 16 8; none 0 12 6 16
+5248_jug_wb01: foliage; bark 0 0 4 16; carved 12 0 16 8
+5251_arokun: none
+5253_kclight: none
+5254_kiramen: none
+5255_wtowltx: none
+5693_sha1_kw5: rough
+5695_sha1_et5: rough
+5697_sha1_et3: rough; none 0 0 8 8
+5701_sh_w03c: foliage
+5702_ht_akari: none
+5703_hikari_1: none
+6287_niji: none
+6288_yu_w14c: foliage
+6291_komono_a: none; carved 14 0 16 4; carved 4 4 8 8; rough 8 4 16 8; carved 0 8 4 12; wood 0 12 4 16; carved 8 8 10 12; carved 12 8 16 10
+6292_yu_w19c: bark
+6293_yu_w23c: none
+6294_tkmizzu: none

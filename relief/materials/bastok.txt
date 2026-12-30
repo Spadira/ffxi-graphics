@@ -1,0 +1,111 @@
+# Bastok: Mines (ROM\1\34), Markets (ROM\1\35), Port (ROM\1\36), Metalworks (ROM\1\37).
+# Checked by eye, 2026-12-27. Same form as rulude.txt; 'mortar' = stone or brick with joints paler than the stones.
+34_bas_h: rough; none 4 0 12 6; none 2 6 8 8; rock 12 0 16 4; block 8 6 16 14; wood 0 12 8 16
+34_bas_item: wood; none 4 0 6.4 4; none 4.4 3 7 4; cloth 8 0 10 3; none 10 0 12 3; none 0.4 4.5 3.7 7.7; none 4.8 4.7 7.3 7.4; rough 12 0 16 5; carved 12 5 16 7; carved 0 8 8 16; none 15 7 16 8; none 14 8 16 10; none 10 13 12 14; rough 12 12 14 16; carved 8 14 10 16
+34_bu_w01c: foliage
+34_doors: carved; none 2 0 5.5 1.6; wood 2.4 4 7.7 6; wood 2.4 9.4 7.7 16; none 10.8 3.2 13.2 6
+34_doors2: carved; none 0 0 2.6 1.4
+34_f2yuka: rough; rock 0 3 11 11; carved 0 7.6 16 8.3
+34_h_metal: rough; none 10 4 16 16
+34_hin_item: cloth; none 0 0 4 6; wood 4 0 8 8; carved 4 8 8 16; none 8 8 16 16; none 0 9 4 15
+34_hin_sig: none
+34_hin_wood: wood; carved 13 6 16 16
+34_hs_stone: rock
+34_kabe: none; mortar 0 1.6 16 8.8; rough 0 0 16 1.6; block 0 8.8 16 16
+34_kabe_hin: block
+34_kabe2_h: block; rough 11.5 0 16 16; rough 10 8.5 12 16
+34_kaidan: rough; carved 0 2 8 16
+34_munt_hin: rock; ground 0 8 16 16
+34_sidestep: rough; none 0 0 2 10; carved 0 10 3 12; none 3 10 5 16; none 0 12 5 16; none 3 1 10 15.6
+34_suna: ground
+34_ten: rough
+34_tou_hin: block
+34_yane_h: block
+34_yuka_h: none; mortar 0 0 9 16; rough 9 0 16 16
+34_fine_a01: none
+34_muzu: none
+34_abuk: none
+34_mz02: none
+34_mz01: none
+34_mz03: none
+34_bsmk: none
+35_b_w01c: foliage
+35_ron_w01c: bark; foliage 0 8 12 12; foliage 0 12 8 16; ground 8 12 16 16
+35_s_3fa: rough; none 0 0 2 16; none 4 0 7 7; carved 4 7 7 8; none 11.8 0 14.2 8; none 2 8 6 10.4; none 10 8 16 10; block 2 10.4 6 16
+35_s_bas_h: rough; none 4 4 12 7; rock 12 0 16 4; block 8 6 16 16
+35_s_door2: carved
+35_s_doors: carved; none 11 3.4 13.2 5.6; wood 2.4 1.6 6.4 4.6; wood 2 9 6.6 11.8
+35_s_ent: block
+35_s_flag: cloth; none 0 8 16 16
+35_s_fount: carved; block 2 0 8 16; rough 8 12.4 16 16
+35_s_fun2: rough
+35_s_item: wood; none 0 0 6.6 4; none 0 4 4 16; carved 12 0 16 7; none 4.4 8.4 7.6 11.7; none 5 12 8 14; none 8 12.2 12 16; none 8 4.6 12 6.6; none 12 10.4 16 16; none 14 6 16 9.6
+35_s_item1: wood; cloth 5 0 8 4; none 7.6 1 12 4; carved 8 0 16 1; cloth 0 4 2 7; none 4.2 5 7 7; none 7 5 8.4 8; cloth 8.4 4 12 8; rough 12 6 16 8; carved 0 9.4 3.2 12; carved 12 8 16 12; cloth 8 8 10.2 10; none 8 10 10.6 12; none 10.2 8 12 9.2; carved 0 12 4 16; carved 8 12 16 15.4
+35_s_jo: rough
+35_s_kabe: none; mortar 0 1.6 16 8.8; rough 0 0 16 1.6; block 0 8.8 16 16
+35_s_kabe2: mortar; rough 0 0 16 2
+35_s_kabe3: mortar
+35_s_metal: rough; none 7 4 8.6 16; none 9.6 3.8 16 4.6
+35_s_munt: rock
+35_s_renga: block
+35_s_roof: block
+35_s_side1: rough; none 2.6 1 10 16
+35_s_sign: none
+35_s_sikui: none; mortar 0 0 16 11; rough 0 11 16 16
+35_s_step2: rough
+35_s_stone: rock
+35_s_sun: none
+35_s_tent0: cloth
+35_s_tent1: cloth
+35_s_tetu: carved
+35_s_wood: wood; none 6.6 6.4 7.4 15.4; rough 8 6 16 16
+35_s_yuka: mortar
+35_s_yuka2: mortar
+36_hns1: none
+36_miz1: none
+36_miz2: none
+36_bas_h: rough; none 4 0 12 7; none 2 6 8 8; rock 12 0 16 4; block 8 6 16 16; wood 0 12 8 16
+36_bas_item: wood; cloth 5 0 7.6 4; none 7.6 1 12 4; carved 8 0 16 1; cloth 0 4 2 7; none 4.2 5 7 7; none 7 5 8.4 8; cloth 8.4 4 12 8; rough 12 6 16 8; carved 0 7 4 9.4; none 0 9.6 4 12; cloth 8 8 10.2 10; none 8 10 10.6 12; none 10.4 8 12 9.2; carved 0 12 4 16; carved 8 14 10 16; none 10 12 12 16; cloth 12 12 16 16
+36_bas_sig: none; carved 0 8 5 13; wood 5 8 8 16
+36_bas_wood: wood; carved 6 6 16 16
+36_cer: rough
+36_doors: carved; none 11 3.4 13.2 5.4; wood 2.2 2 6.6 4.6; none 2 9 6.8 12
+36_flag1: cloth; none 0 8 16 16
+36_fount: rough; block 0 1.4 8 16; none 6.4 3 8 6; none 2.6 10 6 16; carved 8 2 16 10.6
+36_kabe2: mortar; rough 0 0 11 2; block 11 0 16 16
+36_sidestep: rough; block 3.4 0 7.4 9; none 0 9 2 16; none 8 8 10 16
+36_so_door: carved
+36_sp_3fa: block; none 0 0 2 8; none 10 0 16 4; none 10 6 16 8; rough 0 8 16 16; none 4 8.8 7 16; none 11.8 8 14.2 15.4
+36_sp_w: block
+36_yuka_n: mortar
+36_yuka1: mortar
+37_danro: rough; carved 5.8 11 10 12.4
+37_doma: ground
+37_doors: carved; none 1.4 1.4 5.8 2; none 1.4 6.8 5.8 7.4; wood 8 0 16 2
+37_e_b_wall: block
+37_e_pole: rough; none 6 4 8 8; none 4 8 8 16; carved 8 0 12 8; wood 12 0 16 8; none 8 8 16 11; carved 8 11 16 15
+37_e_si: rough; block 5 12.4 14 16; block 8 0 16 1.6
+37_e_stone: rough; carved 10 0 16 10
+37_e_wall: block
+37_e_yuka: mortar
+37_e_yuka2: block
+37_flag: cloth; none 1 2.6 15 10; rough 0 14 16 16
+37_flag2: cloth; none 1.4 3.4 5.4 11.4; none 6.4 3.4 10.4 11.4; none 11 3.4 16 11.4
+37_gyo_sig: none
+37_kama: block
+37_kou_ko: wood; carved 3.4 0 7 8; carved 7 3.8 12.6 8; carved 12 8 16 16
+37_lanp: none
+37_light: none
+37_mono_01: wood; carved 0 6 8 7.6; none 4 7.6 12 9; rock 0 8 4 12; none 7 9 12 12; none 12 7 16 12; none 9.4 13 11.4 15; none 11.4 13 14 16; cloth 14 13 16 16; carved 0 12 4 16
+37_roof: block
+37_sidestep: rough; carved 0 0 4 8; none 0.6 0.6 3.2 3.4; none 0.4 4.4 3.6 7.6; block 6 5 16 8; carved 0 8 8 16; block 8 8 13 9.4; none 13 11 16 14; none 10 10.4 12.6 12; wood 8 10 10 12; block 8 12 13 14
+37_sign: carved; none 0.8 0.6 7.2 3.4; none 8.8 0.6 15.2 3.4; none 0.8 4.6 7.2 7.4; cloth 0 8 16 11; none 0 12 16 16; none 9.4 5 14.6 7.2
+37_ten: rough
+37_tetu_01: carved
+37_tetu_02: carved; wood 12 0 14 4
+37_tetu_03: carved
+37_tetu_05: carved; none 2 12 5 16
+37_wall: rough; mortar 0 3 9.6 8.2; block 0 8.2 9.6 16; block 9.6 4 16 10
+37_yuka_ren: block
+37_yuka2_yo: rough
+37_dai_sig: none; carved 11.4 11.6 16 16

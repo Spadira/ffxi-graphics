@@ -1,0 +1,174 @@
+# Ronfaure, La Theine, Valkurm, Jugner, Batallia, Gustaberg, Konschtat, Pashhow, Rolanberry. Checked by eye, 2026-12-27.
+515_guard_p: bark
+516_guard_b: wood
+517_tak_w01c: bark; none 8 0 16 16
+519_cl: rough; none 8 0 16 16
+528_guard_wl: wood
+529_guard_fl: wood
+544_guard_m: wood; none 6 12 10 16
+545_guard_h: wood; none 13 0 16 16
+548_pal_wr1: rock
+549_rat_w08c: foliage
+582_cl2: rough; none 0 0 8 16
+606_wasi01: none
+608_alb_chr1: rock
+625_pal_wak1: wood
+628_gus_06: rock
+638_hato01: none
+655_gar_chr4: rock
+713_tyo_02c: none
+760_kin_w02c: foliage; bark 8 0 16 16
+773_uwa08a: wood; none 14 4 16 16
+781_sil_w01: none
+791_lat_ro: ground
+856_kahi: rock; carved 0 12 16 16
+868_con_frg2: rock; ground 0 0 6 16
+869_con_fsg1: ground
+871_kin_ws02: rough
+872_kin_ws01: rough
+873_kin_w09c: foliage; bark 0 8 16 16
+874_kin_w01: rock
+875_kin_fg01: ground; rock 0 9.4 16 16
+876_ken_sn1: ground
+877_ken_sg1: none
+878_ken_rg1: rough
+898_uwa06a: wood
+922_jug_wf: ground; rock 0 0 16 4
+926_ju_e01c: none
+1031_komono_2: wood; none 7 0 11 11.6
+1046_kin_w07c: foliage
+1117_hata1: cloth; none 0 0 8 12.8; carved 14 0 16 16; rough 8 0 14 16; wood 0 13 8 16
+1118_uwa10a: rough; carved 0 2.2 16 5.8; none 0 8 8 16
+1119_uwa11a: foliage
+1146_sil_ne02: foliage
+1155_hyousiki: rock; wood 0 0 8 5; none 0 7 8 11
+1156_bat01c: none
+1248_sek_a01c: carved; none 7.8 7.8 16 16
+1313_goz_has4: none
+1363_ron_k01c: foliage
+1364_ron_mark: carved
+1366_ron_w03c: foliage; bark 8 0 16 16
+1404_gate_k01: block
+1405_gateroof: carved
+1407_gus_04: rock
+1408_gus_05: rock
+1409_gus_07: ground
+1410_gus_13: wood
+1411_gus_14: wood
+1420_cl: rough
+1422_kusa_02c: foliage
+1423_con_f01c: block; carved 4 6 6 8; foliage 6 8 12 16; wood 12 0 16 6; foliage 12 6 16 16; carved 4 8 6 16
+1424_con_fgg1: ground
+1425_con_frg1: ground
+1426_con_fro1: ground
+1427_con_h01c: none
+1441_or_w10c: foliage
+1503_gu_w11c: foliage; bark 8 0 16 16
+1659_jag_w02c: foliage
+1660_jug_iw1c: rock; ground 0 8 16 16
+1661_jug_ro: ground
+1662_jug_st: rock
+1663_jug_st02: rock
+1664_awa1: none
+1665_riv01: none
+1666_smk1: none
+1667_tk01: none
+1741_r_ue_03: carved; wood 0 8 8 16; wood 8 7.6 16 11.8
+2076_ken_is1: rough
+2077_ken_mon1: wood
+2078_ken_mon2: rough; carved 8 0 16 10; none 10 1 14 3; wood 0 7 6 16
+2079_ken_rs1: rough
+2080_kin_fg02: none
+2081_kin_w01c: foliage; bark 8 0 16 10; bark 12 10 16 12
+2082_kin_w05c: foliage; none 12 4 16 16
+2083_kin_w06c: foliage; bark 0 0 8 16; bark 8 4 16 6
+2084_kin_w08c: foliage; none 8 8 12 16
+2085_sk_ki01c: ground
+2086_ken_f2: bark
+2097_ron_gate: wood; carved 7 0 16 16; carved 0 12.4 8 16
+2098_ron_jim0: block
+2099_ron_kab0: block; carved 12 0 16 8
+2100_ron_ro: ground
+2101_ron_wf: ground; rock 0 0 16 4.4
+2102_df_ron08: rock; none 13.8 0 16 16
+2103_ro_hata: none; cloth 0 8 16 16; cloth 8 0 16 8
+2175_demo_ob: none
+2244_kon_dou1: rough; carved 0 0 16 6
+2245_par_cwa1: wood; none 0 13.8 16 16
+2246_sek_k01c: rough; carved 0 0 8 16; carved 8 8 16 16
+2247_con_w03c: foliage; bark 8 0 16 16
+2248_leaf01: none
+2403_nol_w01c: bark; none 0 0 4 12
+2404_nor_w04c: bark; ground 8 0 16 12; ground 0 0 8 3
+2477_lat_wf: ground; rock 0 0 16 4.4
+2478_rat_w01c: foliage; bark 8 0 16 16
+2479_rat_w02c: bark; none 0 0 8 4; ground 0 4 8 8; ground 0 13.8 8 16
+2480_rat_w03c: foliage
+2481_rat_w04c: rock; bark 0 0 4 8; foliage 4 4 8 8; none 4 8 8 10
+2482_rat_w06c: rock
+2483_rat_w07c: foliage; none 10 0 16 16
+2484_gateston: block; rough 0 0 6 16; none 6 0 16 10
+2485_gu_w01c: bark
+2486_gu_wo6c: bark; none 0 0 8 4
+2488_komono_1: wood; rough 11 0 16 16
+2594_or_da1: rock
+2595_or_da2: rock
+2596_or_fa1: rock; ground 0 8 16 16
+2597_or_fg1: ground
+2598_or_fr1: ground
+2599_or_ft1: ground
+2600_or_w01c: foliage
+2601_or_w06c: foliage; bark 8 0 16 16
+2602_or_w08c: foliage; bark 0 4 8 7
+2603_or_w11c: foliage
+2604_sek_o01c: ground
+2622_gu_w05c: foliage
+2909_r_ue_01: wood
+2910_r_ue_02: wood; none 7 4 8 6
+2911_rol_w01c: bark; foliage 0 0 12 8; foliage 0 8 8 16
+2912_rol_w05c: foliage; bark 12 0 16 16
+2913_rol_w07c: bark; wood 0 2 8 4; foliage 0 4 8 16
+2914_rol_w08c: foliage; bark 13 0 16 16
+2915_rol_w09c: rock; wood 0 0 4 8; carved 4 0 8 8; foliage 4 8 8 10; carved 14 8 16 10
+2916_ron_ro: ground
+2917_ron_wf: ground; rock 0 0 16 4.4
+2918_sekisho: block; carved 8 0 12 12; none 13 10 16 11; none 11 11 16 12
+2919_sk_rl01c: rock; carved 1 2 7 13
+3916_sek_r01c: rock; carved 1 1 7 14
+4339_gus_15: block; carved 12 8 16 16
+4395_ron_bl: block; none 8 8 16 12; none 4.6 12.6 7.4 16; none 8.8 12.6 11.2 16; none 12.8 12.6 15.4 16
+4396_ron_s01c: rock; wood 0 0 4 16; wood 4 0 6 8; wood 12 0 14 8
+4397_sek_r02c: rock; carved 1 1 7 14
+4484_kon_zil: rough; none 8 0 16 16; none 0 12 8 16
+4485_kon_zil2: rough; none 0 10 8 16; none 14 0 16 16
+4486_kon_zil3: rough; none 0 6 8 16; none 8 0 12 16
+4929_cl: rough; none 8 0 16 16
+4931_jag_w01c: foliage; bark 8 0 12 12; carved 12 8 14 11.8; rock 14 8 16 10; none 0 12 16 16
+4932_uwa10b: rock; ground 0 9.6 16 12
+4933_nor_b1: rough; carved 0 0 6 3.4
+4934_nor_chr2: ground; rock 0 10.6 16 16
+4935_nor_chr3: rock
+4936_nor_doru: mortar
+4937_nor_ine: rough; none 9 0 10 16; none 10 0 13 1.6; none 10 14.4 13 16
+4938_nor_inw: block
+4939_nor_k01c: foliage
+4941_nor_wfr: ground; rock 0 0 16 4.6
+4942_sek_n01c: rock; carved 1 1 8 14
+5414_zi_dup3: rough; none 12 0 16 16; none 0 13.8 16 16
+5415_gu_to01c: block; rough 0 8 8 16; none 8 8 16 16
+5417_gus_08: mortar; block 8 0 16 16; none 8 14 16 16
+5460_con_ho01: cloth; none 0 1.4 8 4; none 0 8 6 16; carved 0 0 8 1.4
+5464_tyo_01c: none
+5872_or_w02c: foliage
+5873_or_w03c: foliage
+5877_or_w13c: foliage; bark 8 0 16 16
+6059_gu_to01c: block; rough 0 8 8 16; wood 8 8 12 12; none 12 8 16 16; none 8 12 16 16
+6060_gus_09: block; rough 8 0 16 8; carved 12 8 16 12; carved 8 8 12 12
+6061_gus_10: rough; carved 0 2.8 12 4; carved 0 5 12 6; carved 14 0 16 16
+6062_gus_11: rough; wood 8 0 16 16; block 0 0 8 16
+6063_gus_12: wood; rough 8 0 16 8; block 0 8 8 16; carved 10 10 12 13; none 14 11.4 16 16
+6507_or_oh1: wood
+6510_or_w04c: foliage
+6512_or_w07c: bark
+6513_or_w09c: foliage
+6515_or_w14c: foliage

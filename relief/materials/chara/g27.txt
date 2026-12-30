@@ -1,0 +1,126 @@
+4130_club_9: carved
+5930_hf_clw1_: carved
+7032_hf_clw6_: carved
+4602_hf_clw8_: carved
+4522_clwc: carved
+4521_hf_clwd: carved
+1566_hf_knf3_: carved
+1567_hf_knf4_: carved
+1568_hf_knf5_: carved
+1569_hf_knf6_: carved
+1570_hf_knf8_: carved
+8759_l_shield: carved
+8760_hf_lshi1: carved
+5927_lshi1_oo: carved
+8761_hf_lshi2: carved
+1830_hf_lshi5: carved
+1831_hf_lshi5: carved
+10639_hf_lshie: carved
+9632_lshil_ei: carved
+9986_lshindia: carved
+9965_hf_lshio: carved
+8294_na_lshif: carved
+7852_oa_lshif: carved
+1571_hf_rap3_: carved
+1572_hf_rap4_: carved
+1573_hf_rap4_: carved
+1574_hf_rap4_: carved
+1575_hf_rap4_: carved
+1600_hf_shi1_: carved
+3902_hf_shi1_: carved
+4129_hf_shi1_: carved
+4604_hf_shi2_: carved
+4616_hf_shi6: carved
+10386_shi_cont: carved
+9526_shi_ome: carved
+8766_hf_shie1: carved
+8768_hf_shie2: carved
+8769_hf_shie2: carved
+8770_hf_shie2: carved
+8771_hf_shie2: carved
+8772_hf_shie3: carved
+8758_shield: carved
+6724_shld000_: carved
+1579_hf_sti1_: carved
+1581_hf_sti1_: carved
+4603_hf_sti5_: carved
+7325_hf_sw_ef: carved
+7324_hf_sw_h5: carved
+1545_hf_swo2_: carved
+9981_hf_swo2j: carved
+1546_hf_swo4_: carved
+1547_hf_swo4_: carved
+1548_hf_swo4_: carved
+1549_hf_swo5_: carved
+1550_hf_swo5_: carved
+1551_hf_swo5_: carved
+1552_hf_swo6_: carved
+1553_hf_swo7_: carved
+1554_hf_swo8_: carved
+1555_hf_swo8_: carved
+1556_hf_swo8_: carved
+1557_hf_swo8_: carved
+1558_hf_swo9_: carved
+1598_hf_swo9_: carved
+1601_hf_swoa: carved
+1602_hf_swod_: carved
+1603_hf_swof_: carved
+4128_swoi_s: carved
+4179_sword_m: carved
+4615_sword_o: carved
+4520_vaj: carved
+5929_weap013_: carved
+9887_clw_ast: carved; none 2 0 12 3
+8652_clwkl_01: rough
+4706_en01: none
+9913_swo2h: none
+7522_m_shld1: none
+7602_m_shld2: none
+6758_knife_h: cloth
+7262_l_shi_cd: carved; none 5 3 16 8; none 0 11 9 16
+10107_l_shi_e_: carved; none 6 3 16 8; none 0 11 9 16
+2301_ls7: cloth
+9167_ls_mate: carved; none 0 2 5 12; none 12 7 16 11
+3356_hf_lshi3: wood
+8763_hf_lshi4: wood
+1583_hf_sti2_: wood
+1584_hf_sti2_: wood
+1585_hf_sti2_: wood
+1586_hf_sti2_: wood
+1587_hf_sti4_: wood
+1588_hf_sti4_: wood
+1589_hf_sti4_: wood
+1592_hf_sti7_: wood
+1593_hf_sti7_: wood
+1594_hf_sti7_: wood
+1595_hf_sti7_: wood
+1596_hf_sti7_: wood
+8711_moru_01: wood
+10074_moru_02: wood
+8762_hf_lshi3: rough
+11112_lshi4_sa: wood; none 5 5 11 11
+9959_lshi_cyk: carved; none 3 3 8 9
+9964_lshi_cyr: carved; none 3 3 8 9
+9962_lshi_hor: carved; none 3 3 8 9
+9958_lshi_kaj: carved; none 3 3 8 9
+9961_lshi_kaw: carved; none 3 3 8 9
+9957_lshi_mok: carved; none 3 3 8 9
+9963_lshi_ren: carved; none 3 3 8 9
+9960_lshi_sai: carved; none 3 3 8 9
+4705_hf_lshib: carved; none 5 7 10 16; none 14 0 16 10
+8062_hf_lshib: carved; none 5 7 10 16; none 1 0 5 12; none 14 0 16 12
+10603_hf_lshie: carved; none 1 6 5 10; none 11 7 15 11
+8668_lshih01: carved; none 3 2 13 11
+11113_lshil_aa: carved; none 0 0 1 16; none 5 0 7 12; none 11 0 13 16; none 5 12 10 16
+9168_lshil_en: carved; none 0 2 6 16; none 10 4 16 12
+7923_seka01: none; carved 0 10 3 16
+8272_shi_cont: carved; none 2 4 7 9
+8764_hf_shie1: carved; wood 4 4 13 16
+8765_hf_shie1: carved; wood 4 4 13 16
+8295_shie_sli: carved; none 0 4 7 12
+8671_shiec_01: none
+8061_sld9_mg1: none; carved 8 7 16 16; none 9 8 15 14
+1590_hf_sti5_: carved; none 6 0 16 4; none 6 7 16 11
+7323_swd_u_cd: carved; none 0 0 16 9
+3537_valen: carved; none 0 8 6 13; none 13 12 16 16
+5928_weap014_: carved; none 5 0 15 6; none 0 6 7 11

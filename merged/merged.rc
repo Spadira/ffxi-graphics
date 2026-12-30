@@ -1,0 +1,10 @@
+#ifndef FFXICHAIN_NO_DGVOODOO
+104 RCDATA "..\\ffxichain\\payload\\real_d3d9.dll"
+#endif
+105 RCDATA "..\\ffxichain\\payload\\dxvk_d3d9.dll"
+106 RCDATA "..\\ffxichain\\payload\\dxvk_d3d8.dll"
+#ifdef FFXICHAIN_NO_DGVOODOO
+109 RCDATA "share\\ffxigraphics.ini"
+#else
+109 RCDATA "..\\ffxichain\\payload\\ffxigraphics.ini"
+#endif

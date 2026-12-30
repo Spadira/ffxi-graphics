@@ -1,0 +1,41 @@
+# Ru'Lude Gardens (ROM\1\39.DAT): what each texture is made of. Checked by eye, 2026-12-27.
+# name: material [; material x0 y0 x1 y1]...   areas are in 16ths of the picture, later ones win
+fine_a01: none
+mz02: none
+bg_spec: none
+door01: carved; none 0 0 3 4; rough 3 0 4.2 4
+e_flag: cloth; none 0.2 4 7.8 11.8
+e_isi: rough
+e_isu: rough; carved 8 0 16 16; carved 1.6 0.2 6.5 2.8; cloth 1.7 2.8 6.4 8
+e_tenjyo: block; carved 0 0 16 1.6; carved 0 14.4 16 16; carved 0 0 1.6 16; carved 14.4 0 16 16
+e_yuka: block
+elb_yuk: block
+hasira: block; carved 0 0.4 16 3; carved 0 4.5 16 7.4; carved 0 8.6 16 9.1; rough 0 9.1 16 12; carved 0 12 16 13; carved 0 13.5 16 14.7
+huti: block; carved 0 0 16 3; carved 0 6 16 8; carved 0 8.6 8 11.5; rough 8 8 12 16
+ju_w05c: foliage; bark 0 0 8 8; bark 14 12 16 16
+ju_w07c: foliage
+ju_w08c: foliage; bark 0 0 4 16; ground 4 0 8 4; carved 4 4 8 12; ground 4 12 8 16
+jyu_xx: cloth
+kaka: block
+komono: carved; wood 0 0 4 8; rough 4 0 8 4; none 10 0 11.7 16
+kusa: ground
+lamp: carved; none 0.8 6.9 3 11.2; none 3.4 4.2 5.7 11.4
+mado: block; carved 2.8 4.2 5.2 8.1; carved 10.8 4.2 13.2 8.1
+map00: block
+map02: block; carved 0 1.5 16 2.7; carved 0 13.7 16 16
+map05: block; carved 0 0 16 1; carved 3 3.5 5 5.8
+map06: rough; carved 0 0 8 3.4; carved 0 13.9 8 16; carved 8 0 16 1; carved 8 15 16 16; carved 8.4 1 11 3; carved 8.4 4.3 11.2 11.6; carved 8.4 13.2 11 15
+map07: block; carved 0 0 16 8; block 5.8 4 8 7; carved 7.3 8.9 14.8 10.8; carved 8 10.6 16 16; none 8.3 11.1 15.7 15.5
+map09: none
+map12: rough; wood 0 0 11.9 4.4; none 4 1 8.1 3.3; carved 0 4.9 12 7.3; carved 0 12 11 13.6; carved 0 14.2 11 16; carved 11.2 11 16 16; none 11.9 12.2 15.4 15.7
+map13: wood; carved 0 0 16 6.6; none 0.6 1.5 4.3 4.9; none 5.1 1.3 9.1 4.9; none 9.8 1.5 13.9 4.9; carved 6.1 6.6 9.5 13; none 9.4 6.5 15.6 13.1; none 1.5 8.3 4.5 11.4; carved 10.4 13.2 16 16; none 7.9 13.2 10.5 15.9
+map14: block; carved 0 0 16 3.6
+map15: cloth; none 0 0 4 16; none 7.9 4.1 12 11.9
+map17: rock
+tenjyo: block; carved 0 0 16 1.4; carved 0 14.6 16 16; carved 0 0 1.4 16; carved 14.6 0 16 16
+tuika_00: block; carved 0 11.6 16 13.9
+tuika_01: rough; carved 8 0.8 16 2.1; carved 0 8 16 9.3; carved 0 12.9 16 14.2
+yane: block
+yuka01: rough
+yuka02: block
+yuka03: cloth

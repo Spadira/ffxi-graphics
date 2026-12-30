@@ -1,0 +1,162 @@
+# San d'Oria: Southern (ROM\1\31), Northern (ROM\1\32), Port (ROM\0\113), Chateau d'Oraguille (ROM\1\33).
+# Checked by eye, 2026-12-27. Same form as rulude.txt; 'mortar' = stone or brick with joints paler than the stones.
+31_arch: rough
+31_door0: wood; carved 0 0 16 8; carved 0 8 4 16; carved 12 8 16 16; carved 8 10 12 13; carved 8 13 10 16; none 10 13 12 16
+31_door1: wood; none 1 2 15 13.5
+31_door2: wood; carved 1 2 16 13.5
+31_gaitou: carved; none 0.3 3.3 3 6.7; none 3.8 3.3 5.8 6.7; none 6.3 3.3 8.1 6.7; none 9 0 11.7 2.8; none 9 3.5 11.7 6.6
+31_hata: cloth; none 6 0 16 4; none 8 0 16 16; none 0 10.5 8 14.2
+31_ido: rough; carved 8 0 16 7; carved 0 4 8 8; carved 0 8 4 16; carved 8 8 16 16
+31_jimeni_0: none; mortar 0 0 16 8; carved 0 8 16 16
+31_jimeni_1: block
+31_jimeni_2: block
+31_jimenk_0: wood; carved 0 8 16 12.5
+31_kabe: mortar
+31_kabe_0: mortar
+31_kabe_1: rough
+31_kabe_2: rough; carved 0 0.8 16 2.2; carved 0 11.8 16 13.3
+31_kabe_3: rough
+31_kadan: rough; carved 0 2.7 16 4.2; carved 0 10.8 16 12.2
+31_kannban0: wood; carved 8 8 16 16; none 0.6 12.8 5.4 15.6; none 6 12 8 16
+31_komono0: wood; cloth 0 4 6 8
+31_komono1: wood; cloth 8 0 16 4; cloth 0 12 8 16; none 9.4 9 12.4 10.6
+31_komono2: carved; cloth 9 4 14 8; none 8.4 12.4 12 14; none 8 10 12 12; wood 0 12 8 16; none 12 12 16 16; none 14 4 16 8
+31_kudamono: rough
+31_mark_01: none
+31_mizo: rough; none 1 2.6 2.9 15; none 5 2.6 6.9 15; none 9 2.6 10.9 15; none 13 2.6 14.9 15
+31_orkmado0: wood; carved 0 0 16 4; none 12 4 16 9.5; none 5 13 10 15
+31_renga: none; mortar 0 0 16 12; rough 0 12 16 16
+31_rerf1: carved
+31_rerf2: mortar
+31_rerf3: carved
+31_rerf4: carved
+31_rerf5: rough; carved 0 7.7 16 14
+31_ron_w01c: bark; foliage 0 8 8 16
+31_saku0: carved
+31_san_w01c: foliage; bark 12 4 16 16
+31_shpmado0: wood; cloth 8 6 14 12; none 0.4 8.4 7.6 12; block 0 12 16 16
+31_siba0: ground
+31_sibasaku: wood
+31_tent0: cloth; none 0 0 12 2; none 8 4 10 16; none 10 4 16 7.4
+31_tent1: none
+31_tubo: none
+31_wood0: wood; carved 0 4 8 8
+31_wood1: wood; carved 0 0 16 4.4; carved 8 4.4 16 8; none 8 7 11 8; cloth 0 8 16 10; rough 0 10 8 12; none 8 10 16 12
+31_yane_0: block
+31_mz02: none
+31_fine_a01: none
+32_ron_w01c: bark; foliage 0 8 8 16
+32_san_d_h0: carved
+32_san_d_sy: none
+32_san_d_t0: wood; carved 0 0 4 16
+32_san_d_t1: carved
+32_san_d_t2: wood
+32_san_d_y0: none; carved 0 9 16 16
+32_san_funs: rough; carved 0 1.8 8 4; carved 8 0 16 2.4; carved 8.8 8.4 16 10.8; carved 0 9.3 8 13; carved 0 14.5 8 16
+32_san_g_ki: wood
+32_san_g_ko: none; carved 8 8 16 12; carved 0 12 16 16
+32_san_g_y0: wood; carved 0 10 16 16
+32_san_g_y1: wood; carved 0 0 16 4; carved 0 11.5 16 12.7
+32_san_g_y2: wood; carved 12 0 16 4; none 12 10 16 16
+32_san_g_y3: wood; carved 8 0 14 8
+32_san_hasi: wood
+32_san_hata: cloth; none 6 0 8 4; carved 8 0 14 4; wood 8 4 14 16; carved 14 0 16 16
+32_san_kaa0: block
+32_san_kaa1: block; carved 1.8 9 4.6 15; carved 7.4 9 10.2 15; carved 13 9 15 14.4
+32_san_kaa2: rough; carved 0 0 16 1; carved 0 5.8 16 10.2; carved 0 11.8 16 13.8
+32_san_kaa4: block; carved 0 3.8 16 6; carved 0 10 16 12.2
+32_san_kaa5: carved; none 8 0 16 4
+32_san_kab0: mortar
+32_san_kab1: mortar
+32_san_kab3: block
+32_san_kadn: rough; carved 0 5.6 16 7; carved 0 9 16 15.4
+32_san_mado: carved; none 3 6 5 16; none 11 6 13 16
+32_san_mons: carved
+32_san_mrk0: none
+32_san_mrk1: cloth
+32_san_reri: rough; none 9.6 0.8 16 15
+32_san_sak1: carved
+32_san_sak2: carved
+32_san_seid: wood; none 0 0 6 8; none 0 8.6 4 10; none 0 11 3 15; none 4 14 8 15.6; none 6 8.6 8 10; none 8 4 12 6; carved 12 2.4 16 12
+32_san_shp0: rough; wood 8 4 10 8; wood 0 12 6 16; mortar 0 1.4 3.4 4; mortar 12.8 0 16 4
+32_san_shp1: wood; cloth 8 6 14 12; none 0.4 8.4 7.6 12; block 0 12 16 16
+32_san_shp2: rough; none 1 2.6 2.9 15; none 5 2.6 6.9 15; none 9 2.6 10.9 15; none 13 2.6 14.9 15
+32_san_siba: ground
+32_san_ston: rough; carved 0 1.7 16 2.8; carved 10 4.6 14 14; carved 0 13.5 16 14.8
+32_san_tetu: carved; none 12 0.4 14 2.6; none 12 5 14 7.8; none 12 8.4 14 10.6; none 12 13 14 15.8
+32_san_yan0: block
+32_san_yan1: block; carved 12.8 0 16 16; carved 0 15.2 16 16
+32_san_yuk0: block; carved 0 9.8 16 14; ground 0 14 16 14.7; carved 0 14.7 16 16
+32_sh_w01c: foliage
+32_t_s2_ko1: wood; carved 0 0 4 8; carved 13.3 0 16 16; none 4.2 8 10 12; carved 4.5 8.2 8 10; none 4.2 12.6 6.8 15.8; none 7 12 10 16
+32_t_s2_ko2: wood; carved 13.8 0 16 13; none 6 13 8 16; none 10 13 13.5 14; none 14.2 0.7 15.8 1.7; none 14.2 3.4 15.8 4.3; none 14.2 5.4 15.8 6.4; none 14.2 8 15.8 9
+113_san_bell: rough; carved 0 1 16 2; carved 0 9.2 16 16
+113_san_auct: carved; none 0 0 16 4
+113_san_boad: wood; none 6 4 11 12
+113_san_cren: carved
+113_san_door: wood; carved 0 0 16 8; carved 0 8 4 16; carved 7 8 16 11; none 11 0 12.6 1.6; none 4 9 7 10; none 8 10 11 16; none 11 11 16 12; none 8 12 12 16
+113_san_dor2: wood; carved 0 0 16 8; carved 0 8 4 16; carved 7 8 16 11; none 11 0 12.6 1.6; none 4 9 7 10; none 11 11 16 12; none 12 12 16 16
+113_san_emb: carved; none 14 0 16 16
+113_san_has0: rough; carved 0 0 4 12; block 0 12 16 16
+113_san_has1: block; carved 0 8 16 9.2; carved 8 9.8 16 11.2; carved 0 10 8 11; carved 0 12 16 15.2; wood 4 3.6 8 5
+113_san_has2: carved
+113_san_has3: rough; carved 0 9.6 16 14
+113_san_hat0: none; cloth 0 0 5.7 16
+113_san_hata: cloth; none 1 10.2 15 14
+113_san_jim0: block
+113_san_jim1: rough; block 0 11 16 13; carved 0 13.8 16 15.2
+113_san_kab0: mortar
+113_san_kab1: mortar
+113_san_kab2: rough; carved 0 1.8 16 7.5; carved 0 12.6 16 14
+113_san_kab3: rough; carved 0 0 16 1.6; carved 0 5.8 16 10
+113_san_kab4: rough; wood 0 8 16 9
+113_san_kab5: block; carved 0 7.8 16 14.4
+113_san_kab6: carved; rough 0 11.6 16 16
+113_san_kai0: rough; carved 0 3.8 16 6; carved 0 9.8 16 12; block 0 12 16 16
+113_san_kbn1: wood; rough 0 8 8 16
+113_san_mad0: wood; carved 2 0 14 4; carved 2 12 16 16; none 11.4 4 16 9.5
+113_san_mad2: wood; block 0 0 6 4; carved 4 4 8 8; carved 0 8 6 16
+113_san_mark: none; carved 0 8 7.5 12
+113_san_saku: carved
+113_san_tal: wood; carved 11 4 15.2 8; carved 0 8 10 14; none 0.5 8.5 3.8 10; none 0.5 11 3.8 12.7; none 0.5 13.3 3.8 14; none 14 0 16 4; none 14 8 16 16; none 8 14 10 16; none 15.2 4 16 8; cloth 10.5 9 13.5 13.5
+113_san_tana: wood; carved 8 0 16 16
+113_san_wod0: wood
+113_san_yan0: block
+33_arch0: none; block 0 6 12 8; block 0 11 16 12; block 0 15 12 16; block 8 5 16 6
+33_b_1: none; carved 8 7 16 8.2; carved 8 14.6 16 16; carved 8 7 9 16; carved 15 7 16 16
+33_b_1b: none
+33_carpet1: none
+33_curtain: cloth
+33_door0: carved
+33_e_ekken: carved; none 1 0 8 3; none 2 4 3.5 8; cloth 0.5 8 3.5 10; cloth 4 12.6 6.5 16; none 4 4 6 8; none 9 3.8 14 6.8; none 9 13 16 15.6; none 12 8 14 10; none 6 5 7 7.4
+33_hasira: rough; carved 0 0.6 8 4; carved 0 4 8 5; carved 0 6.8 8 14.6
+33_hata: cloth; carved 0 0 8 4; none 0 4 8 14; carved 0 14 16 15; none 8 0 9 14; none 15.2 0 16 14
+33_k_hata_2: cloth; none 6.4 0 8 16; none 8 12 16 16; none 12 0 12.6 12; none 0 13 6.4 16; none 8 10 16 12
+33_kabe0: block
+33_kabe1: mortar; carved 0 0.8 16 3.4
+33_kabe2: mortar
+33_kabe3: none; carved 0 0 11 3.4; carved 0 8 12 10
+33_kabe4: none; carved 0 4 12 5.8; carved 0 11.6 12 12.4
+33_kabe5: rough; none 1.2 0.8 3 4; none 5.2 0.8 7 4; none 9 0.8 11 4; none 13 0.8 15 4; carved 0 4.2 16 5.6; mortar 0 6 16 9; carved 6.4 6.6 9.2 8.2
+33_kaidan0: none
+33_komono0: carved; wood 0 8 16 16; wood 12.8 4 16 8
+33_komono1: wood; carved 0 4 9.4 8; carved 10 0 16 8; none 12.8 1 16 2.4; none 12.6 6 16 7.6; none 0.4 8 8 12
+33_markbase: none
+33_monsyou: rough; carved 0 2.4 16 5.6; carved 0 8 4 12; carved 8 8 14 13
+33_niwa0: rough; carved 4 4 8 8; carved 4.2 8.4 6 11.6; carved 4 12.4 16 15; carved 8 8 16 12
+33_niwaarch: block
+33_niwajim0: ground
+33_niwajim1: mortar
+33_niwajim2: ground
+33_niwaobi0: rough; carved 0 0 16 2; carved 0 4 16 6; carved 0 10 16 11
+33_obi1: carved; none 0 6 16 8; none 0 11.4 16 12.6
+33_sh_w07c: foliage
+33_sun_kom: none; carved 0 7.4 6 9.4; carved 12 7.4 16 9.6; carved 0 14 16 16; carved 6 9.6 9 11.4
+33_sun_wep: carved; none 8 0 12 7; none 12 4 16 7; none 1 9 4 11
+33_tenjyou0: none; carved 0.4 0 8 1.6; carved 0.4 6.4 8 8; wood 8 4 16 7; wood 0 8.8 16 16; wood 12 8 16 8.8
+33_tenjyou1: wood
+33_yane: block
+33_yuka0: mortar
+33_yuka1: none; block 4 0 8 16
+33_yuka2: none
+33_yuka3: none; carved 0 14 16 16

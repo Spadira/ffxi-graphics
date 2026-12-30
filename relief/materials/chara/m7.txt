@@ -1,0 +1,49 @@
+1188_hopper: rough
+1189_hopper2: rough
+1068_flea_01: rough; none 8 0 16 8; none 0 14 4 16
+1067_nomi: rough; none 8 0 16 8; none 0 14 4 16
+6674_crawler0: none; rough 0 8 3 14; rough 12 6 16 11
+3399_tar: rough
+3400_tar2: rough
+3398_tarantul: rough
+8994_trant3_0: rough; none 5 0 16 6; cloth 0 5 5 10; cloth 8 10 16 16
+11814_mushi: rough
+9311_bel2_k01: rough; none 4 0 7 4
+9310_bel2_k02: rough
+7592_bel_k01: rough; none 4 0 7 4
+7591_bel_k02: rough; none 7 0 14 5
+707_beel_01: rough; none 2 1 5 5; none 0 9 4 15
+6980_beel_01: rough; none 2 1 5 5
+7554_ev: none
+9673_hk_head: rough
+9672_hotakuwa: rough; none 7 5 9 9
+4594_l_bug: rough; none 7 0 11 8; none 5 10 15 16; none 0 10 4 15
+7555_l_bug: rough; none 0 13 2 16
+6897_ev: none
+7021_ev: none
+7254_ev: none
+6898_man_a01: rough; none 0 12 4 16
+6899_man_a02: rough
+7022_man_b01: rough; none 0 12 4 16
+7020_man_b02: rough
+7255_man_c00: rough; none 0 12 4 16
+7253_man_c01: rough
+6982_muka2_y: rough
+11506_mukade: rough
+11507_mukade2: rough
+10421_mukade2_: rough; none 7 0 16 9
+10420_mukade_d: rough; none 0 0 12 6; none 5 6 16 12
+1686_ev: none
+1683_kumo: rough; none 2 4 5 7
+1684_kumo: rough; none 2 4 5 7
+1685_kumo: rough; none 4 4 16 16
+1687_kumo: rough; none 2 4 5 7
+1181_butterfl: none
+1183_butterfl: none
+1185_aura: none
+1184_b_q01: none
+6692_mag_mot1: cloth; none 5 6 9 10; none 0 0 2 3; none 0 14 2 16
+7540_mag_mot1: cloth; none 5 6 9 10; none 0 0 5 16; none 2 0 10 5
+6693_mag_mot2: rough; none 4 0 6 2; cloth 6 0 16 16
+7541_mag_mot2: rough; none 4 0 6 2; cloth 8 0 16 16; cloth 2 12 8 15
+6691_pillbug: rough

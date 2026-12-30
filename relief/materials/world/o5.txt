@@ -1,0 +1,264 @@
+# Adoulin outdoor areas, Abyssea, Escha, Reisenjima. Checked by eye, 2026-12-27.
+518_warp: none
+522_kum4: none
+546_tu_w04c: foliage
+554_kona: none
+639_tent: cloth; none 12 5 16 8; none 5 8 16 10; carved 0 8 5 12.6; none 0 12.6 6 16
+640_gray: none
+660_sar_yuk3: ground
+923_sil_yuk3: ground
+925_rot_ac3: bark
+953_beta: none
+1009_tsuta01: bark
+1029_boy_wf: ground
+1067_mei_mon1: carved
+1068_me1_wal3: block
+1144_smok: none
+1148_dkmz: none
+1228_wani_was: carved
+1229_tsuta02: bark
+1230_swords: carved
+1360_nami: none
+1381_bo_w05c: foliage
+1413_strm: none
+1438_kum0kum1: none
+1439_kum0kum2: none
+1460_kei_iwa: rock
+1461_kei_kab1: rock
+1462_kei_kusa: ground
+1464_kei_w03: bark; none 12 0 16 16
+1465_kei_w06: foliage
+1674_kabe_ki: bark
+1675_kei_w02: foliage
+1676_ret_kus3: ground
+1677_rt_w04c: foliage
+1678_tenjo: foliage
+1679_yok_g00: ground
+1680_yok_g01: ground
+1681_yok_iwa1: rock
+1682_yok_iwa3: rock
+1683_yok_iwa4: rock
+1684_yok_koke: ground
+1685_yok_pl1: foliage
+1686_yok_pla0: foliage; bark 0 0 8 16
+1687_yok_pla1: foliage; bark 12 0 16 16
+1688_yok_pla3: foliage
+1689_yok_tr2: bark
+1690_yok_w01: bark; foliage 0 0 8 16
+1691_yok_w02: foliage; bark 0 0 4 16
+1692_yok_w03: foliage
+1693_yok_w1: foliage
+1694_yok_wal1: rock
+1695_yok_wal2: rock
+1697_taki: none
+1698_tubu: none
+1699_awa: none
+1700_nami: none
+1701_rc02: none
+1702_hapa: none
+1976_f_higmag: none
+1977_f_higma2: none
+2023_mu01: none
+2024_mt00: none
+2025_smk6: none
+2026_wave: none
+2209_g03: rock
+2379_kei_g01: ground
+2380_kei_g02: ground
+2381_kei_g03: ground
+2382_kei_w01: foliage
+2383_kei_w04: foliage
+2384_kei_w08: foliage
+2385_kei_w09: foliage
+2389_ka: none
+2390_jel0: none
+2391_abks: none
+2522_ch_mk: bark
+2523_chery: foliage
+2524_df_a1: carved
+2525_df_a2: carved
+2526_df_a3: carved
+2527_df_a4: carved
+2528_df_a5: rough
+2529_df_ron03: rough; carved 4 4 8 16; carved 8 0 16 16
+2530_fg2: ground
+2531_fg2_l: ground
+2532_fg4: ground
+2533_fg6: ground
+2534_fg8: ground
+2535_fg9: ground
+2536_hashi01: block
+2537_hashi03: rock
+2538_hashi04: rough
+2539_k01: foliage
+2540_k04: foliage
+2541_kusa11: foliage
+2542_kusa12: foliage
+2543_kusa13: foliage
+2544_r_k02a: foliage
+2545_sasa1: foliage
+2546_sasa2: foliage
+2547_sasa3: foliage
+2548_sasa4: foliage
+2549_sasa6: foliage
+2550_stone1: carved
+2551_take: wood
+2552_take_at1: foliage
+2553_take_ha1: foliage
+2554_take_ha2: foliage
+2555_take2: foliage
+2556_takenoko: bark; none 0 0 8 16
+2557_win03: ground
+2558_fg01: none
+2559_fk01: none
+2614_m1: none
+2756_syo_f01: rough
+3870_gar_wll1: rock
+3872_mo_chr3: rock
+3873_mo_entr: rock
+3874_mo_lav1: rock
+3876_mo_yk0: ground
+3877_mo_yk1: ground
+3879_mo_yk3: ground
+3885_wav9: none
+3886_mo_kai1: rock
+3887_wmg4: none
+3888_mny0: none
+3889_smk7: none
+3890_mst2: none
+3891_mo_kbt1: rock
+4343_ma_g2: foliage
+4344_ma_g3: foliage
+4345_ma_g5: foliage; none 0 9 11 12
+4346_ma_g6: foliage; none 12 10 16 16
+4347_ma_g7: foliage
+4348_ma_g9: foliage; bark 0 0 4 16
+4349_ma_gyo3: cloth; none 11 2 15 7
+4350_ma_gyo5: rock
+4351_ma_gyo6: rock
+4352_ma_ktk1: rock
+4353_ma_tr1: foliage
+4354_ma_tr2: foliage
+4355_ma_tr4: foliage
+4356_ma_wa1: wood; carved 0 0 6 4; carved 12 0 16 4
+4357_ma_wa2: cloth; foliage 0 0 6.2 16; foliage 6 5 11 16
+4358_ma_wa3: cloth; none 4 6 8.4 9.6; none 12 0 16 16
+4359_ma_wa4: wood; carved 8.6 0 16 7.4; none 0 11 16 12; none 4 12 16 16
+4360_ma_wa5: wood; none 12.8 0 16 16; carved 0 0 8 3.8
+4361_ma_wa6: none; cloth 5.8 0 11 8
+4362_wa_ten1: wood; cloth 9.6 3 16 9; cloth 11 0 16 3; none 8 6 10.6 8; none 10.6 8.8 16 10; cloth 0 11.4 16 16; none 5.6 7.4 10.6 10.4
+4363_mkl0: none
+4364_tak1: none
+4366_rc02: none
+4373_pik_yuk1: ground
+4394_gu_i01c: rock
+4548_fall: none
+4883_entr: rock
+4885_ka_kb: none
+4886_ka_syoku: foliage; bark 12 0 16 16; none 8 12 12 16
+4887_me1_wal5: carved
+4888_rot_ac6: bark; none 0 8 8 16; none 8 0 16 16
+4889_snow: ground
+4891_wall: rock
+4892_wall02: rock
+4893_wall03: rock
+4894_wall04: rock
+4895_wall05: rock
+4896_hkt2: none
+4897_fkpk: none
+4898_f_icrk: none
+4899_f_icau: none
+4900_yuki: ground
+4901_lin: none
+5102_wall03: rock
+5104_wall05: rock
+5105_flower01: foliage
+5106_wall08: rock
+5107_wall_a: rock
+5112_li_izu: none
+5113_li_munt1: rock
+5114_re_tou: rock
+5115_ret_f: ground
+5116_ret_kiw1: bark
+5117_ret_kus2: ground
+5118_ret_kusa: ground
+5121_ret_w02: ground
+5122_ret_w: ground
+5123_rt_w01c: foliage
+5128_rt_w06c: bark
+5129_rt_w07c: bark
+5130_z_seki01: rough
+5133_kum1kum0: none
+5400_kei_bos2: bark
+5401_kei_bos3: bark
+5402_kei_bos6: foliage
+5403_kei_bos7: carved
+5404_kei_gate: wood; none 0 13.6 3.6 16; none 0 8 4 10; none 12 6 16 10; none 14 12 16 14.4
+5405_ado_gate: none
+5624_h4: rough
+5625_h3: rough
+5626_hy1: rough
+5627_hy2: rough
+5628_ajisai01: foliage
+5629_fg7: ground
+5630_h1: rock
+5631_h2: rock
+5632_hashi02: block
+5633_higan: foliage
+5634_kiusa: foliage
+5635_moya: none
+5636_rengyo: foliage
+5637_step01: rough
+5638_stone02: rough; none 4 0 8 5; none 8 4 12 16
+5639_stone3: carved
+5640_ume: foliage
+5641_win02: rock
+5642_spl: none
+5643_sui1: none
+5644_ami1: none
+5645_awa1: none
+5646_buk1: none
+5648_unlb: none
+5650_fish: none
+5651_krs: none
+5656_tubaki01: foliage
+5657_tubaki02: foliage
+5658_tubaki03: foliage
+5659_tubaki04: foliage
+5660_bs_st: carved
+5962_en_sn_p1: ground
+5963_en_sn_p2: ground
+5964_en_sn_w1: ground
+5966_en_w01: bark; none 0 0 12 16
+5967_en_wa02: foliage; none 12 0 16 8; none 4 12 12 16
+5968_en_wa03: foliage
+5969_en_wa04: foliage
+5973_or_da2: rock
+5974_or_da3: rock
+5975_or_fg1: ground
+5976_or_ft1: ground
+5977_or_ft2: ground
+5978_ryuboku: bark
+5980_tsuta01: bark
+5983_kira: none
+5984_line: none
+5985_nam5: none
+5986_nam4: none
+5987_nam3: none
+5988_gray: none
+5989_wave: none
+5990_kake: none
+5992_ootsuta2: none
+6036_ka2_ashi: foliage
+6037_ka2_flw: foliage
+6038_ka2_pl1: foliage; bark 8 8 12 16; none 10 10 16 16
+6039_ka2_pl2: foliage
+6040_ka2_pl3: foliage
+6041_ka2_root: bark; ground 0 5 16 16
+6042_ka2_stm2: ground
+6043_ka2_stmp: bark
+6045_ka2_tree: bark
+6046_rot_ac4: bark
+6047_sekaiju2: none
+6048_ka2_tre2: bark
+6049_tkmz: none

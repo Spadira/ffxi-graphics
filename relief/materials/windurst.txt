@@ -1,0 +1,146 @@
+# Windurst: Waters (ROM\0\78), Walls (ROM\0\79), Port (ROM\0\80), Woods (ROM\0\81), Heavens Tower (ROM\1\38).
+# Checked by eye, 2026-12-27. Same form as rulude.txt.
+78_t_win16a: none
+78_yasi_01c: foliage
+78_win_w10c: foliage; none 0 8 4 12
+78_win_w08c: foliage
+78_win_w07c: foliage
+78_win_w01c: bark; foliage 0 0 8 16
+78_win_m04: foliage
+78_win_m03c: foliage
+78_win_m02c: foliage; bark 0 4 4 16; rock 4 8 8 16; rough 8 0 12 8
+78_win_m01c: foliage; rock 0 0 4 16; none 4 0 8 12; none 12 0 16 16; ground 8 0 12 8
+78_win_ku02: foliage
+78_win_ku01: foliage
+78_win_k04c: foliage
+78_win_k02c: foliage
+78_win_k01c: foliage; ground 0 0 4 16; rough 4 0 8 16
+78_wi_mori: foliage
+78_t_win25a: rough; carved 0 4 9.6 16; none 10 11 14 16
+78_t_win24a: block; ground 0 3 16 10
+78_t_win23a: ground
+78_t_win22a: block; none 14 4 16 8; none 12 0 16 4
+78_t_win21a: block
+78_t_win20a: wood
+78_t_win19a: none; block 0 0 8 16; ground 8 0 16 16
+78_t_win18a: wood; carved 1 2 6 6.6; carved 1 9.6 6.4 14.4; carved 9.6 9.4 14.6 14.4
+78_t_win17a: block; ground 0 1.6 16 6
+78_t_win15a: wood; none 0 5 8 6.8; none 10 8 14 14; none 12 6.4 14 7.2
+78_t_win14a: wood
+78_t_win13a: none; wood 8 0 16 16
+78_t_win12a: wood; none 0 0 8 2.4; none 0 2.4 6 4; none 6 0 8 4; none 0 4 4 8; carved 4 4 8 8; none 11 0 12.8 4; none 10.4 6 15.6 8; carved 0 8 8 16; block 12 8 16 16; none 8 13 12 16
+78_t_win11a: none
+78_t_win10a: wood; none 13 12 16 16; none 0 0 8 4
+78_t_win09a: rock; ground 0 0 16 3
+78_t_win08a: block; wood 0 0 8 5; none 1 5 8 12; carved 0 5 1 16
+78_t_win07a: ground
+78_t_win06a: rough
+78_t_win05a: block; ground 0 5.4 16 7
+78_t_win04a: wood; none 12 0 16 8
+78_t_win03a: none; wood 0 0 4 6; wood 10 0 16 6; wood 0 14 8 16
+78_t_win02a: block; ground 0 0 16 2; ground 11 2 16 16; ground 7 14 16 16
+78_t_win01a: block; ground 9.6 0 12 16
+78_t_win00a: ground
+78_fine_a01: none
+79_t_win07: block; ground 0 0 16 1.8
+79_win_w0c: foliage
+79_win_m02c: foliage; bark 0 4 4 16; rock 4 8 8 16; rough 8 0 12 8
+79_t_win00: ground
+79_t_win01: block; carved 10 12 12 16; ground 8 0 10 16
+79_t_win02: block; carved 2 0 8 8; carved 4 10 8 12; none 5 12 7.6 15.6; none 6 0 8 2; none 2 10 4 12; wood 0 10 2 16; ground 14 0 16 16
+79_t_win03: rough; wood 4 0 8 8; foliage 8 0 16 7; none 0 8 16 12; none 8 7 16 16
+79_t_win04: wood; none 12 0 16 8
+79_t_win05: block; ground 0 5.4 16 7
+79_t_win06: rough
+79_t_win08: rough; bark 0 6 8 14; ground 0 0 16 5; rock 8 9 16 16
+79_t_win09: rock; ground 0 0 16 3
+79_t_win10: block; ground 0 0 16 2; ground 0 2 3 12; ground 0 12 16 14
+79_t_win11: none
+79_t_win12: wood; none 0 0 8 4; none 0 4 4 8; carved 4 4 8 8; carved 0 8 8 16; carved 8 0 12 8; block 8 8 13.2 12; none 12 0 16 8; none 12 14 14 16
+79_t_win13: none; wood 8 0 16 16
+79_t_win14: wood
+79_t_win15: block
+79_t_win16: none
+79_w_w10c: none; foliage 8 0 16 16
+79_win_k03c: ground
+80_t_win01c: block; ground 8 0 10 16; wood 10 4 14 8; carved 10 8 13.6 10; carved 10 12 12 16
+80_t_win00c: ground
+80_t_win02c: block; ground 0 12 8 16; ground 8 0 14 3; ground 14 0 16 16
+80_t_win03c: none; wood 10 0 16 6; carved 4 6 8 8; rough 4 8 8 10
+80_t_win04c: wood; carved 14 0 16 16; carved 12 13 14 15
+80_t_win06c: rough
+80_t_win09c: rock
+80_t_win10c: ground
+80_t_win11c: none
+80_t_win12c: wood; none 0 0 8 4; none 0 4 4 8; carved 4 4 8 8; none 8 0 16 4; carved 0 8 8 16; none 8.8 8 10.8 16; none 12 7 14 12; none 8 6 10 8; carved 14 5.6 16 6.6; carved 14 11 16 12
+80_t_win13c: none; cloth 10 6 15.6 16; wood 8 9 10 16
+80_t_win14c: wood
+80_t_win15c: wood; none 0 5 8 6.8; none 12 6.4 14 7.2; carved 10 12 14 14
+80_t_win16c: none
+80_t_win17c: block; ground 0 1.6 16 6
+80_t_win18c: wood; carved 0 4 6 8; carved 7 5 14 6.6; carved 1 9 6 15; carved 9.6 9 14.6 15
+80_t_win21c: block
+80_t_win24c: block; ground 0 3 16 10
+80_win_w01c: bark; foliage 0 0 8 16
+80_kamome01: none
+80_taki01: none
+80_t_win03f: none
+81_tobi01: none
+81_abuk: none
+81_mz01: none
+81_t_win29d: rough
+81_t_win28d: wood; none 0 0 7.8 6; none 8 0 12 2.2
+81_t_win27d: wood; none 0 1 16 3.2
+81_t_win26d: block; ground 0 0 4 4; ground 8 10 14 12; ground 0 12.6 16 16; none 12 6 16 8
+81_t_win25d: wood; none 0 0 12 5; carved 4 5 8 6; none 4 6 8 8; none 0 6 2 8; none 9 9.6 13.6 14.4; none 0 13 7.4 16; none 12 3.4 16 4.8
+81_t_win23d: wood; none 4 1 8 6; none 1.6 8.6 6.4 11.4; none 10 7 13.6 11; carved 10 6 16 7; carved 0 12 8 16
+81_t_win22d: wood; carved 8 9 16 16
+81_t_win21d: block
+81_t_win20d: rough
+81_t_win19d: ground
+81_t_win18d: wood; carved 9 2.6 14 7; carved 1 8.6 6.4 15; carved 9 8.6 14 15
+81_t_win17d: block; ground 0 1.6 16 6
+81_t_win16d: none
+81_t_win15d: rough
+81_t_win13d: none; cloth 10.4 10 15.4 16
+81_t_win11d: none
+81_t_win10d: ground
+81_t_win09d: rock
+81_t_win08d: block; carved 4 0 12 2; none 12 0 16 2; carved 10 2 14 9; wood 14 2 16 10; wood 0 8 4 14; none 4 10 8 12; carved 8 10 16 12; wood 0 13 16 16; none 10 12 15.4 15.4
+81_t_win07d: ground
+81_t_win06d: rough
+81_t_win04d: wood; carved 13.6 0 14.2 2; carved 12 4.2 14 5.2; carved 14 7 16 8
+81_t_win03d: none; wood 10 0 16 6; carved 4 6 8 8; rough 4 8 8 10
+81_t_win02d: block; ground 0 1 8 3.4; ground 8 0 14 2; ground 14 0 16 16; ground 0 12 8 16
+81_t_win00d: ground
+38_t_w06kab: block
+38_ami: none; carved 8 0 16 16
+38_d_w01_ar: block
+38_d_w01_w2: bark
+38_d_w01_wd: bark
+38_for_base: rough; carved 0 0 8 8; block 9 0 14 11; none 0 8 8 14; none 14 0 16 16; block 8 11 12 14
+38_hos_w02c: foliage
+38_mizo: block; carved 0 0 1.8 16; none 1.8 8 16 16
+38_t_w06kb3: carved
+38_t_w06kbs: block; none 0 4 7.8 8
+38_t_w6kbs2: rough; carved 0 0 1.4 16; carved 0 0 8.8 1.6; none 1.4 1.6 8.8 16; carved 10 0 11.4 16
+38_w_other2: block; none 8 0 16 4
+38_w_other4: rough
+38_w_others: carved; none 4 0 8 3; wood 4 3 8 8; none 14.4 0 16 6; none 5 8 7 10; none 7 8 8 12; wood 8 8 16 12; none 8 12 16 16
+38_w_stairs: block
+38_w_symbol: block; wood 0 0 8 4; carved 8 0 14 8; none 4 5.6 6 8; none 6 8 9 9; none 10 9 14 11
+38_w05_doro: rough
+38_w05_hibi: rough; none 9 9.4 14.6 14
+38_w05_kb1: block
+38_w05_kb2: block
+38_w05_kb3: block; carved 0 0.6 16 4
+38_w05_km05: none; block 0 0 7.8 7.4; wood 13 9 16 11; wood 13 11 16 14
+38_w05_km52: rough; carved 8 8 12 16; carved 12 0 16 16
+38_w05_obi: block
+38_w05_pol: block; carved 1.6 0 3.4 16; carved 12.4 0 14 16
+38_w05_ten1: none
+38_w05_ten2: none
+38_w05_tsr: block
+38_w05_yk1: block
+38_w05_yk2: rough
+38_win_m01c: foliage; block 0 0 4 16; none 4 0 8 12; none 12 0 16 16; ground 8 0 12 8

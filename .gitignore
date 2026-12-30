@@ -1,0 +1,30 @@
+# built
+*.obj
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.res
+*.pyc
+__pycache__/
+merged/payload_id.h
+merged/*_build.txt
+merged/build_out.txt
+merged/*.raw
+merged/share/*
+!merged/share/ffxigraphics.ini
+package/dist/
+relief/rt_build.txt
+# downloaded or your own: DXVK, dgVoodoo, settings
+ffxichain/payload/*
+!ffxichain/payload/README.md
+# made from the game's files: never commit these
+*.DAT
+*.dds
+*.npz
+*.bin
+*.png
+relief/materials/pkg*/
+relief/materials/**/list.csv
+relief/materials/**/*_all.txt

@@ -1,0 +1,92 @@
+10_hm_g11_2: none
+11_hm_h11_2: none
+209_hm_h51_1: none
+206_hm_h71_1: none
+207_hm_h81_1: none
+12_hm_hed11: none
+1442_tef2eli1: none
+1441_tef2ggg1: none
+1444_tef2grun: none
+1445_tef2ha01: none
+1443_tef2sey1: none
+1446_tef2t001: none
+1312_eff2aur2: none
+1313_eff2sm01: none
+1315_a_eff2un: none
+462_kw: none
+461_ti: none
+3910__bakubom: none
+3911_p_bakufr: none
+3912_p_bakuhw: none
+3913_p_bakukn: none
+3914_p_bakurn: none
+3915_p_bakuun: none
+3916_p_bakuur: none
+7616_hk01: none
+7620_lin: none
+7617_rg01: none
+7619_sen: none
+10410_g_chaoku: none
+10409_e_chaos: none
+10217_e_lucky: none
+11202_gat1: none
+11203_gat2: none
+11204_gat3: none
+11205_gat4: none
+4911_ballgh64: none
+4905_g_ballkr: none
+4909_ballkrb1: none
+4907_ballsek1: none
+4910_ballsnc1: none
+8979_ev: none
+8978_magata: none
+11196_bpk1: none
+11197_moku: none
+11198_ring: none
+11199_ssid: none
+11200_uzu1: none
+11201_wa1: none
+10609_auw0: none
+1022_a_bakhbm: none
+1023_a_bakhbp: none
+1024__bakhiwa: none
+1025__bakhjin: none
+1026_a_bakhkm: none
+1027_a_bakhkn: none
+1028_bakhmera: none
+1029_a_bakhrr: none
+11880_hf_sao1_: none
+11881_hf_sao1_: none
+11882_hf_sao1_: none
+11883_hf_sao1_: none
+336_hf_swo3_: carved
+7_hm_b11_2: cloth
+8_hm_b11_3: cloth
+9_hm_f11_2: rough; none 0 0 4 16; none 7 4 16 16
+13_hm_l11_2: cloth
+14_hm_m11_2: cloth; none 10 0 16 16
+675_flag: wood; none 0 0 2 6; none 1 7 4 12; none 6 0 16 16; none 0 12 16 16
+10506_t_boxnij: carved; cloth 11 0 16 16
+9601_iro_kami: none; carved 0 10 6 16
+10170_inosis20: cloth; none 8 5 11 8; rough 6 12 13 16
+9295_dth_p01_: carved; rough 8 2 16 16; none 11 4 14 7; none 11 0 16 3
+9297_hf_b_ax4: carved
+9298_hf_scy1_: carved
+10505_t_boxnij: carved; cloth 0 8 16 16
+10608_k_b2_g: rock
+10613_usa_tx: cloth
+10817_qr_kids2: cloth; none 0 0 4 5; none 14 14 16 16
+10471_gob_hero: rough
+10473_mog_00_2: cloth; none 0 10 3 15
+10635_damon01_: rough; none 10 1 14 4
+10819_puddin_p: rough
+3320_himo: none
+4996_himo2: cloth
+6726_kagaribi: rough; none 2 4 6 8; none 10 4 14 10; none 1 13 6 16
+6727_box: wood; none 8 8 16 11; cloth 8 4 16 8
+10636_bahamut_: rough; none 6 13 9 15
+652_himo: cloth
+10184_2hs_3_da: carved
+10185_gob_hero: rough
+10622_oak_chao: rough; cloth 4 2 11 16
+10623_kame_cha: carved; rough 5 0 11 16; rough 10 10 16 16

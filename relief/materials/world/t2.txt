@@ -1,0 +1,118 @@
+# Selbina, Mhaura, Kazham, Norg, Rabao. Checked by eye, 2026-12-27.
+530_guard_f: wood; rough 11 4 16 16; none 0 12.8 1 16
+607_clod_a01: none
+645_light2: none
+763_miizu: none
+817_bri_wood: wood
+857_kin_w04c: foliage
+954_iwa0: rock
+955_ri_w01c: foliage; none 0 10 2 12
+956_ri_w02c: foliage; bark 0 4 6 16; none 6 10 14 16
+957_ri_w04c: foliage; bark 4 0 8 8; bark 8 4 12 8
+958_ri_w05c: foliage
+959_ri_w06c: bark; foliage 0 8 4 16
+960_ri_w07c: foliage; block 0 0 4 16; rough 4 0 8 4
+961_ri_w10c: foliage
+962_ri_w12c: foliage
+963_ri_w13c: bark; foliage 4 4 12 8; none 4 4 12 8
+964_riq_is: rock
+965_riq_oa1: ground
+967_hamon: none
+968_bblsm: none
+1016_mer_w03c: foliage; rough 12 0 16 8; carved 12 8 16 16
+1030_koza: none
+1089_kanban: wood
+1090_woodgate: wood; none 0 0 8 3.8; none 0 6.2 8 8
+1179_sand001: ground
+1182_ri_w03c: foliage; bark 8 0 16 16; rough 1 9 7 15
+1185_suna0: ground
+1361_kin_w03c: foliage; bark 0 0 16 8
+1516_rain_b01: none
+1551_yu_w08c: foliage
+1815_tent: cloth; none 4 0 16 12; none 0 12 16 13.6; carved 0 13.6 16 14; wood 0 14 16 16
+1980_woodtop: wood
+2149_nor01_05: wood; carved 0 0 3 6.8; carved 8 6.4 14 8; carved 8 9 14 14; carved 0 10.8 8 11.4
+2150_nor01_06: wood; carved 4 0 8 4; none 6.8 0 8 4; carved 0 4 8 8; carved 8 6 12 9; none 10 9 12 10; carved 4 8 8 12; carved 14 0 15 16
+2151_nor01_0c: wood; carved 0 0 4 8; cloth 4 0 12 6; none 12 2 16 4; ground 12 0 16 2; none 2.6 6 4 8
+3231_cgu_suna: ground
+3692_blindpat: none
+3693_door: wood; carved 4 0 16 16; none 5.4 4 14.6 11.6
+3694_ka_w01c: bark; foliage 0 0 8 8; none 0 0 4 4; foliage 14 0 16 4
+3695_ka_w02c: none; foliage 8 0 16 16
+3696_ka_w03c: foliage
+3698_ka_w05c: foliage
+3699_ka_w06c: foliage; bark 8 0 16 16
+3700_ka_w07c: foliage
+3701_ka_w08c: foliage; ground 8 0 16 8; none 8 8 12 16
+3702_kabe_lav: rock
+3703_komono_a: none; carved 14 0 16 4; carved 4 4 8 8; rough 8 4 16 8; carved 0 8 4 12; wood 0 12 4 16; carved 8 8 10 12; carved 12 8 16 10; wood 10 0 12 3
+3704_nekko: bark
+3705_roof_lav: rough
+3706_sign: none
+3707_signtaku: none
+3708_wood_dai: wood; none 10 12 16 13
+3709_yanewara: rough
+3710_yuka_gr2: ground
+3711_yuka_grs: ground
+3712_yuka_mud: ground
+3713_sign_auc: none
+3715_sib1: none
+3725_itakabe: wood
+4189_nor01_00: ground
+4190_nor01_01: rock
+4191_nor01_02: ground
+4192_nor01_03: wood
+4193_nor01_04: wood; carved 8 0 10 8; carved 14 0 16 5; carved 8 8 16 16
+4194_nor01_07: rock
+4195_nor01_0a: wood; carved 0 0 4 4; none 4 0 8 6; carved 8 0 14 4; carved 0 4 8 8; none 8 4 14 5; none 14 4 16 12; none 6 8 8 10; none 2 8 4 10; carved 4 10 8 14; none 14 12 16 14; carved 0 12 4 16
+4196_nor01_0b: wood; none 7 7 12 8; none 6 0 7 1; none 4 9 8 12; carved 8 8 12 12; none 10 12 12 14; carved 12 13 15 16
+4197_nor01_ka: wood; carved 0 10 8 12; none 0.8 10.6 7.2 12; none 0 12 8 16; carved 8 12 12 16; none 12 12 16 16
+4198_nor01_sw: carved; none 2.4 8 13 12; none 1.8 0 16 1.4
+4199_nagare01: none
+5001_kin_w02c: foliage; bark 8 0 16 16
+5002_sel_f1: wood
+5003_sel_f2: wood
+5004_sel_f3: wood; cloth 0 0 16 8; carved 0 12 8 14; none 8 12 11 14; carved 8 14 16 16
+5005_sel_fg1: none
+5006_sel_hus1: wood; none 14 10.4 16 16
+5007_sel_kai: rough
+5008_sel_kai1: wood
+5009_sel_kmn1: wood; carved 0 0 7 4; none 2.4 1.2 5.4 3; none 0 4 16 8; carved 0 8 12 14; none 12 8 16 16; none 0 14 16 16
+5010_sel_kmn2: wood; none 6.6 0 16 8; none 8.4 8 16 16; none 4 12 10 16
+5011_sel_kmn3: wood; none 4 3 8 7; none 8 7 12.4 13; none 4 3 11 6; carved 11 0 12.4 8; carved 0 8 8 16; none 13 0 14.4 4.8; none 14.4 0 16 2
+5012_sel_kmn4: none
+5013_sel_koy1: wood; none 13.4 6 16 14; none 5.4 15.4 16 16; ground 2 14 5.4 16; carved 12 0 16 6
+5014_sel_wl1: rock
+5015_sel_wl2: rock; ground 0 0 16 8
+5221_suna2: ground
+5224_fuusya1_: wood
+5225_fuusya0_: wood
+5226_fuusya0: wood; none 0 0 8 8; cloth 0 8 8 12; none 0 12 8 16
+5227_fuusya1: wood
+5228_fuusya2: wood
+5229_obj_hane: none; cloth 4 0 16 8
+5230_komono0: wood; carved 0 8 8 16; carved 14 4 16 6
+5231_komono1: cloth; carved 3.4 0 4.4 16; carved 0 3.4 16 4.2; carved 0 11.6 8 12.4
+5232_fuusya3: rough
+5233_ri_w08c: foliage; bark 8 0 16 8; none 8 10 16 16
+5234_ri_w11c: foliage; bark 0 8 8 16; ground 8 8 16 16
+5235_ri_w09c: foliage; bark 0 8 8 16
+5237_rope: cloth
+5238_komono2: none; carved 0 12 5 16; rough 0 0 8 12
+5240_hasira: wood
+5492_door: carved; rough 8 0 16 16
+5493_far_mt: rock
+5494_hata: none; cloth 0 10 8 16; carved 10 8 16 10
+5495_hata2: none
+5496_m_kaida: rough; carved 0 8 16 16
+5497_mah_sig: none; carved 12.6 13.4 16 16
+5498_mah_w01c: foliage
+5499_mal_kom2: wood; carved 0 0 4 4; carved 4 0 8 4; carved 4 4 8 6; carved 0 6 4 8; none 2.8 6 4 8; none 8 9.6 16 16; carved 0 12 2 14
+5500_mal_komo: wood; none 0 0 8 4; carved 0 4 8 8; none 8 0 16 4; carved 0 8 8 12; carved 0 12 16 16; none 2 13 14 15
+5501_mal_roof: rough
+5502_mal_ston: block
+5503_pattern: none
+5504_r_wall: rock
+5505_sh_wood: wood; carved 8 0 14 8; none 14 0 16 4; none 3 11.6 8 13
+5506_sunachi: ground
+5507_yuka: rough

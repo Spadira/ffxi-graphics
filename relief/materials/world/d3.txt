@@ -1,0 +1,413 @@
+# Aht Urhgan and Shadowreign dungeons, instances, remnants, Walk of Echoes. Checked by eye, 2026-12-27.
+553_d_pai_k0: wood; carved 0 6 8 12; none 5.4 6 8 8; cloth 0 12 16 16
+673_ar_ar00: none
+674_ar_tenjo: rough
+675_ar_asiba: carved
+676_ar_te_k: carved
+677_ar_hasir: carved
+678_are_d01: carved; block 9 5 16 14
+679_ar_y: none
+680_ar_uekab: carved
+681_ar_sto01: rough; carved 0 0 16 1.6; carved 0 6.6 16 11; carved 0 14.4 16 16
+682_ar_tate1: carved
+683_ar_itahs: carved
+684_d_atr_00: rock
+685_ar_yp02: carved
+686_ar_wp1: carved
+687_ar_wp02: carved
+688_ar_w03: carved
+689_ar_tens1: carved; none 8 0 14.6 8; none 5.6 0 8 3.6; none 0 11 4 16
+690_ar_pl00: rough
+692_ar_kaikb: carved
+693_ar_kaidn: carved
+694_ar_dt01: carved
+695_ar_door3: carved
+696_ar_door2: carved
+697_ar_door1: carved
+698_ar_circl: carved
+699_ar_tp01: carved
+700_ar_bos_d: carved
+701_ar_skabe: block
+703_d_pai_a0: carved
+704_d_pai_a1: wood
+705_d_pai_a3: wood
+706_d_pai_a4: wood; carved 8 0 12 5; cloth 8 5 16 16
+707_d_pai_a5: carved
+708_d_pai_a6: none
+709_d_pai_a7: wood
+710_d_pai_a8: cloth
+774_ar_sodai: carved
+775_ar_socp1: carved; none 0 4 8 8
+777_ar_nuki: carved
+778_door: none
+779_d_pai_a2: carved
+823_atorug: carved; none 0 0 6 8
+824_d_pai_k9: cloth
+825_stratus: none
+993_d_pai_01: rock
+994_d_pai_02: rock
+995_d_pai_03: rock
+996_d_pai_04: none
+997_d_pai_k1: wood
+998_d_pai_k4: rough
+999_d_pai_k5: carved; wood 0 0 16 5
+1000_d_pai_k6: carved; wood 0 8 16 12
+1001_d_pai_ka: wood
+1002_d_pai_kc: wood
+1003_d_pai_kg: wood
+1004_d_pai_kh: carved
+1005_grdawa: none
+1124_hamb: none
+1126_bok1: none
+1127_1lava: none
+1128_2marave: none
+1219_d_pai_k2: wood
+1220_d_pai_k3: cloth
+1221_d_pai_k8: carved; rough 0 10 16 16
+1222_d_pai_ki: rock
+1315_ug_w03c: foliage; carved 12 0 16 4; none 14 4 16 16
+1316_ug_w02c: foliage
+1317_tu_w02c: foliage
+1320_gia_w02: bark; foliage 0 8 8 16; ground 0 6 8 8
+1321_db_w02c: foliage
+1322_atm_yuk4: ground
+1323_atm_yuk3: block
+1324_atm_yuk2: block
+1325_atm_yuk1: block
+1326_atm_stp1: rough
+1327_atm_sak1: rough
+1328_atm_pol1: rough; carved 0 0 7.4 16; none 8 6.2 16 7.8; carved 8 8 16 16
+1329_atm_mud1: ground
+1330_atm_lmp1: rough; none 0 2 16 4.2; carved 1 4.2 8 16
+1331_atm_kab2: rough; none 0 11.6 16 14
+1332_atm_kab1: rough
+1333_atm_iz02: rough; none 0 3.6 8 6; none 0 12 8 14; carved 8 8 16 14
+1334_atm_iz01: rough; none 3 0 5.4 16
+1335_atm_iro3: carved
+1336_at_w01: foliage
+1337_atm_cst1: rough; carved 0 4 16 14
+1338_atm_izm1: none
+1339_atm_iro2: carved
+1340_atm_iro1: carved
+1341_atm_pol3: carved; none 0 1 16 2; none 0 13.8 16 15
+1342_sora: none
+1343_atm_gt01: block
+1344_atm_dor1: carved
+1345_atm_pol2: carved
+1346_atm_dor2: carved
+1347_atm_jtn1: none
+1348_smoke: none
+1349_hun1: none
+1350_hun2: none
+1351_sibu: none
+1352_tak1: none
+1353_ligh: none
+1354_eye1: none
+1356_une1: none
+1357_aur1: none
+1358_me01: none
+1384_riz_his1: none
+1385_riz_kw01: bark
+1387_riz_kw03: foliage
+1388_riz_kw04: foliage
+1389_riz_ob12: rough
+1390_riz_wal1: rock
+1391_riz_wf01: ground
+1392_riz_wod1: wood
+1393_riz_yuk1: rock
+1394_happ: none
+1446_gst_s_09: cloth
+1447_gst_s_20: wood
+1643_krorv: rock
+1644_twrva: none
+1858_1marave: none
+1861_d_pai_k7: carved
+1862_d_pai_kb: carved
+1863_d_pai_kd: carved
+1864_d_pai_ke: wood
+1865_d_pai_kf: wood
+2072_frgw: none
+2189_ar_soc_b: carved
+2190_riz_doa1: carved
+2191_riz_ob10: none; carved 0 0 4 4; cloth 0 4 4 16; ground 8 8 16 16
+2192_riz_ob13: none
+2193_riz_obj4: rough; cloth 0 10 16 16
+2194_riz_obj5: rough
+2195_riz_obj6: rough
+2196_riz_obj7: ground
+2197_riz_obj9: none
+2198_clod_a02: none
+2325_zva_h04: cloth; none 0 0 2 9; none 5 3 16 10; carved 0 13.6 16 16
+2326_zva_s01: none
+2327_zva_b01: carved
+2328_zva_c01: block
+2506_dust: none
+2507_cld1: none
+2508_lat_wf: rock
+2509_lat_ro: ground
+2510_ba_wal01: rock
+2511_ba_kusa1: rock
+2512_8wht: none
+2514_fla1: none
+2515_cld1: none
+2516_snc1: none
+2517_base: none
+2518_glo1: none
+2519_shk1: none
+2588_yfune01: wood; carved 8 0 16 8; carved 10.6 8 16 16
+2589_yfune03: wood; carved 12 0 16 16
+2590_yfune034: wood
+2608_zva_h036: none
+2732_d_mag_uk: carved
+2733_d_mag_uj: carved; block 0 6.4 16 14
+2734_d_mag_ui: carved
+2735_d_mag_uh: carved
+2736_d_mag_ug: carved
+2737_d_mag_uf: carved; ground 0 12 16 16
+2738_d_mag_ue: carved
+2739_d_mag_ud: carved
+2740_d_mag_uc: carved
+2741_d_mag_ub: rough; none 8 8 16 13; block 0 13 16 16
+2742_d_mag_ua: carved
+2743_d_mag_u9: carved
+2744_d_mag_u8: carved; block 8 0 16 13
+2745_d_mag_u6: carved
+2746_d_mag_u5: carved
+2747_d_mag_u4: carved
+2748_d_mag_u3: carved
+2750__pl_fl01: foliage
+2751__pl_fl02: foliage
+2752_riz_ic01: none
+2753_riz_ic02: none
+2754_riz_ic03: none
+2755_riz_ic04: none
+2757_ar_soc: carved
+2758_kma1: none
+2759_kmd1: none
+2760_kme1: none
+2782_bed_01: rock; carved 0 8 12 16; none 8 8 12 12
+2783_bed_02: rock; none 8 10 12 16; carved 8 0 12 8
+2784_bed_mon2: rock
+2785_bed_pla1: foliage
+2786_bed_pla2: foliage
+2787_bed_t01: rock; none 0 0 16 9.6; carved 0 12 8 16
+2788_bed_t02: rock; none 8 8 16 16
+2799_r_ue_02: wood; ground 0 1 8 2; none 7 4 8 6
+2801_db02_t10: none
+2802_cr_sk03: carved; none 0.4 2.6 2.6 7
+2803_cr_sk02: carved; cloth 1 3 7 7; cloth 0 11 13.6 16
+2804_tb_sk: wood
+2805_tb_k01sk: wood; cloth 0 0 8 8; cloth 8 12 16 16
+2806_rol_w_sk: foliage
+2807_r_ue_03: wood; cloth 8 0 16 8
+2808_r_ue_01: wood; ground 8 2.4 16 4; ground 14 12 16 16
+2809_kitc2: rough; none 4 0 8 5.6; wood 0 0 4 7; carved 8 0 16 6
+2810_kitc_sk: wood; none 0 0 8 4; none 0 4 4 8; none 5.4 6 8 12; carved 8 0 13.4 5.6; cloth 8 5.6 12 10
+2811_kok_w03d: foliage
+2812_r_iron: carved; wood 12 8 16 16; rough 11 0 16 8
+2813_mi_02c: none
+2814_dovuni02: wood; none 0 4 4 12; foliage 4 4 8 12; rough 8 12 16 16; cloth 0 0 16 1.4; none 12 4 16 12
+2815_davoi_r2: ground; rough 0 0 4 6
+2816_davoi_r: block; rock 0 12 16 16
+2817_dov03_03: cloth; none 1 3 7 8.4; none 9.6 7.6 14.6 13.6
+2818_dovuni01: wood; none 0 0 8.8 3.8; carved 4 8 8.4 12; none 4 12 8 16
+2819_chur: wood; rough 0 0 16 6; carved 10 0 16 6; carved 4 6 10 8; carved 0 13 10 16; block 11 10.6 16 16; rough 0 12 6 13
+2820_chur02: rough
+2821_chur03: rough
+2823_dav_w03c: foliage; bark 8 0 16 16
+2824_davoi_g: carved
+2825_dovuni03: wood
+2826_dovuni04: wood; rock 0 0 12 4; rock 0 4 8 8; none 8 3 12 4
+2828_go_kw06: foliage
+2829_jimenk_0: wood
+2830_or_w09c: foliage
+2831_ork_flg: cloth; none 2.6 2 13 13
+2832_ork_shi: wood; none 0 11.6 10 12.8
+2833_ork_tow: rock
+2834_rol_w07c: foliage
+2835_saku0: carved
+3220_magiwa: none
+3222_cgu_a: carved; none 2 0 5.6 10.4
+3224_cgu_b: carved
+3225_cgu_deng: carved
+3226_cgu_do02: carved
+3227_cgu_flag: none
+3228_cgu_kai2: rough; block 0 6 16 12; none 0 12 16 16
+3229_cgu_mvm0: carved
+3230_cgu_saku: carved
+3232_door01: carved
+3233_g_09etc: carved; none 7.6 8 10.4 10.8
+3234_g_09ki2: wood
+3235_g_09mado: carved
+3236_g_09ten: carved
+3237_moku: wood; carved 1 4 4 9; carved 8 12 12 14; none 12 12 16 16
+3238_trelt: none
+3239_ba_gat01: block; wood 8 0 16 10; carved 8 11.6 16 14; carved 0 14 16 16
+3240_ba_gataa: wood
+3241_ba_gatf: none; carved 12 0 16 16
+3242_ba_lig02: carved; none 11.6 4 14 5.6
+3243_ba_gat00: carved
+3244_ba_gat02: block; carved 11.8 0 16 16; carved 0 9.6 12 11.8
+3245_ba_gat03: wood
+3246_ba_gat08: block; wood 13 0 16 16
+3247_ba_lig00: carved
+3255_d_pai_05: rock
+3256_d_pai_d0: carved
+3257_d_pai_d1: rough; carved 2.6 3.4 10 11.6
+3258_hosbccor: none
+3259_d_koga01: wood; carved 0 0 16 4
+3260_d_koga02: wood; carved 0 0 16 5.6
+3261_d_koga04: wood; carved 0 2 13 3.8
+3262_d_koga06: wood; carved 10 0 13.6 11
+3263_d_koga07: carved; wood 0 0 16 1.6
+3264_d_koga08: carved
+3265_d_koga12: wood
+3266_d_koga13: rough
+3267_d_koga14: wood
+3268_d_koga15: wood
+3269_d_koga17: carved
+3270_d_koga19: rough
+3271_d_koga20: none
+3272_kanagu: carved; wood 0 0 8 8; wood 8 8 16 12
+3274_eli_w01: foliage; cloth 0 0 4 16
+3275_eli_w02: foliage
+3276_eli_w03: foliage; rough 12 8 16 16
+3279_d_nof03: foliage
+3280_uwa03: rock
+3282_uwa02b: cloth
+3283_uwa02c: cloth
+3284_uwa02a: cloth; none 0 8.6 16 12.6
+3285_saidan01: carved; rough 8 5 16 12; none 2 5 8 11.6; rough 4 11.6 8 16
+3286_d_notu02: carved
+3287_d_nop01: carved
+3288_d_nola01: carved
+3289_d_nogr04: rough
+3290_d_nogr03: rough
+3291_d_nogr02: carved
+3292_d_nogr01: rough; carved 1.6 2 11 13.6
+3293_d_nofr01: none
+3294_d_nof01: foliage
+3295_d_noco04: carved
+3296_d_noco02: carved
+3297_d_noco01: carved; block 8.6 0 14 7.6
+3298_d_noal03: rough; carved 0 0 16 3; none 8 9.6 13 12; none 0 14 16 16
+3299_d_noal02: rough; carved 0 8.4 16 14.6
+3300_d_noal01: rough; carved 0 0 16 8; none 2 8.8 7 11.6; carved 10 9.6 16 12
+3301_moy2: none
+3302_moy1: none
+3304_moy4: none
+3306_lat_w04: foliage
+3307_lat_w03: foliage; bark 12 0 16 8; bark 0 8 4 16
+3308_lat_w02: foliage
+3309_lat_w01: foliage
+3761_d_mag_b0: carved
+3762_d_mag_b1: carved
+3763_d_mag_b3: carved
+3764_d_mag_b4: carved
+3765_d_mag_b7: carved
+3767_d_mag_b9: carved
+3768_d_mag_ba: carved
+3769_d_mag_bb: carved
+3770_d_mag_bc: rough
+3771_pd_gate0: carved; none 2 2 4 4
+4260_d_pai_b0: wood
+4261_d_pai_b1: wood
+4262_d_pai_b2: wood
+4263_d_pai_b3: carved
+4264_d_pai_b4: carved
+4265_d_pai_b5: carved
+4266_d_pai_b6: rough
+4267_d_pai_b7: wood; carved 6 0 11 5
+4268_d_pai_b8: wood; rough 6 4 16 12.6
+4269_kinka_0: ground
+4270_sppefc: none
+4271_otakara: carved; none 0 0 8 16
+4272_kinka_1: none
+4273_txcoin: none
+4274_coin: ground
+4275_riz_obj8: cloth
+4753_ki00: wood; carved 0 8 13.6 16
+4845_zva_mar2: rock
+5748_gz_f_02: ground
+5749_gz_w_01: rough
+5751_gst_s_01: carved; wood 0 8 16 14
+5752_gst_s_02: wood; none 0 0 16 7.8; carved 4 10 14 12
+5753_gst_s_03: wood
+5754_gst_s_04: wood
+5755_gst_s_05: wood; carved 0 6 16 9; carved 0 12 16 14
+5756_gst_s_06: wood
+5757_gst_s_07: wood
+5758_gst_s_08: carved
+5759_gst_s_11: wood
+5760_gst_s_12: wood; carved 14 0 16 8
+5761_gst_s_13: carved
+5762_gst_s_14: carved
+5763_gst_s_15: carved
+5764_gst_s_16: carved
+5765_gst_s_17: wood; carved 8 0 16 16
+5766_gst_s_18: carved
+5767_gst_s_19: carved
+5768_gst_s_21: carved
+5769_gst_s_k1: wood
+5770_gst_s_k2: rough
+5771_gst_s_x1: wood; carved 7 0 16 4.4; carved 0 3 8 9
+5772_gst_s_y1: wood
+5773_gst_s_y2: wood
+5774_gst_s_y3: carved
+5775_gst_s_y4: carved; none 1 8 7 11; none 5 13.6 8 15.4
+5776_gst_s_y5: wood; carved 0 3.8 16 6
+5777_gst_s_y6: none
+5778_gst_s_z1: none; carved 8 4 16 7.8; wood 0 7 9 16
+5779_gst_s_z2: none; carved 0 0 8 8
+5780_gst_s_z3: carved
+5781_gst_s_z4: carved
+5782_gst_s_z5: carved
+5783_gst_s_z6: carved
+5784_gst_s_z7: none; wood 8 0 16 16
+5785_gst_s_z8: carved
+5786_gst_s_z9: none
+5787_twramp: none
+5788_fnramp: none
+5789_souler: none
+5790_soulanm: none
+5791_glass: none
+5792_yfune02: wood
+5793_riz_ob16: none
+5794_riz_doa1: carved
+5795_riz_ob15: none
+6378_riz_tu01: bark
+6379_go_sh02: foliage
+6380_riz_is02: rock
+6381_riz_pl03: none
+6382_riz_pl04: none
+6383_ug_w01c: foliage
+6384_riz_pl01: foliage
+6385_riz_is04: rock
+6386_riz_pl02: foliage
+6387_riz_is05: rock
+6388_riz_is01: block
+6389_riz_wf01: ground
+6390_riz_is03: rock
+6430_ozt_d01: carved
+6431_ozt_hata: cloth; none 1.6 3 10 7.6; none 0 11.8 8 16
+6433_ozt_mado: carved
+6434_ozt_p01: foliage
+6435_ozt_t01: carved; none 0 8.6 4 16; none 5.6 3.4 9.4 8
+6436_ozt_w01: wood; carved 0 3.6 4 4.4; carved 4.4 1.4 8.4 2.2; carved 8 0 16 10; carved 12 13 16 16
+6437_alb_a: carved
+6438_alb_b: carved
+6439_alb_c: carved
+6440_alb_d: wood; carved 0 2 8 8; rough 8 6 16 14; block 0 14 11.6 16
+6441_alb_e: wood; carved 12 6 16 16
+6442_alb_f: wood; carved 0 0 9.6 7; carved 12.4 0 16 16; none 13 2 14 3
+6444_alb_g: carved; wood 0 0 14 4; none 14 10.4 16 12.8; none 14.4 0 16 4
+6445_alb_h: carved
+6446_alb_i: carved; cloth 2.4 4.4 6 10; cloth 0 12 8 16; none 11 4 14 10; none 13 0 15 3
+6447_alb_j: wood; carved 0 4.6 8 13; cloth 0 0 8 4.6
+6448_alb_k: wood; rough 0 12 8 16
+6449_alb_l: carved
+6450_alb_m: rock; wood 0 0 4 10; carved 0 11 6.4 16; none 6.4 12 12 16
+6451_alb_n: wood; none 0 4 8.6 14; carved 0 0 16 4
+6452_alb_u_01: rough; block 0 0 8 12; none 8 12 12 16
+6453_alb_u_03: block; rough 5 0 12 5; rough 6 8 10 16; none 4.6 6 6 16; none 10 6 11.6 16
+6454_db02_t10: none
